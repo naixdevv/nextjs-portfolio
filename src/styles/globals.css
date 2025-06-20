@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: var(--color-dark);
+  }
+}
+
+@theme {
+  /* header, footer, background */
+  --color-dark: #222831;
+
+  /* ใช้กับ card, sidebar, หรือ hover state */
+  --color-dark-light: #393E46;
+
+  /* ใช้เป็น สีเน้น เช่น ปุ่ม, ลิงก์, hover text */
+  --color-accent: #00ADB5;
+
+  /* ใช้เป็น highlight / hover effect */
+  --color-highlight: #EEEEEE;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-dark);
+  font-family: var(--font-poppins);
+}
+
+button {
+  cursor: pointer;
+}
