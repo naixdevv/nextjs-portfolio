@@ -3,7 +3,7 @@ import { ArrowDownToLine } from "lucide-react"
 
 export default function HomeSection() {
   return (
-    <section id="home" className="bg-[url('/stacked-waves-haikei-1.svg')] bg-no-repeat bg-cover w-full h-fit pt-22 pb-6 px-6 scroll-mt-22">
+    <section id="home" className="bg-[url('/stacked-waves-haikei-1.svg')] bg-no-repeat bg-cover w-full h-fit pt-22 pb-6 px-6 md:scroll-mt-18">
       <div className="grid justify-center w-full gap-4">
         <div className="flex justify-center">
           <Image

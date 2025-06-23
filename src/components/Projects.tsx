@@ -2,9 +2,11 @@
 
 export default function ProjectsSection() {
   return (
-    <section id="projects" className="bg-accent w-full h-fit p-6 scroll-mt-22">
+    <section id="projects" className="bg-accent w-full h-fit p-6 md:scroll-mt-18">
       <div className="grid grid-cols-1 justify-center w-full gap-4">
-        <h2 className="font-bold text-2xl text-white text-center">Projects</h2>
+        <div className="flex items-center justify-center h-12">
+          <h2 className="font-bold text-2xl text-white">Projects</h2>
+        </div>
         <div className="grid md:flex w-full">
           <div className="bg-dark-light w-full min-h-14 rounded-t-xl md:rounded-l-xl md:rounded-tr-none p-6">
             {/* <Image

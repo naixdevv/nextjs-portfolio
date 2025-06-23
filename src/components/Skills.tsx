@@ -24,9 +24,11 @@ export default function SkillsSection() {
   ]
 
   return (
-    <section id="skills" className="bg-[url('/stacked-waves-haikei-2.svg')] bg-no-repeat bg-cover w-full h-fit p-6 scroll-mt-22">
+    <section id="skills" className="bg-[url('/stacked-waves-haikei-2.svg')] bg-no-repeat bg-cover w-full h-fit p-6 md:scroll-mt-18">
       <div className="grid grid-cols-1 justify-center w-full gap-4">
-        <h2 className="font-bold text-2xl text-white text-center">Skills</h2>
+        <div className="flex items-center justify-center h-12">
+          <h2 className="font-bold text-2xl text-white">Skills</h2>
+        </div>
         <div className="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-6 lg:grid-cols-8 gap-6">
           {skills.map((skill: Skills, index: number) => (
             <div key={index} className="flex flex-col gap-2">

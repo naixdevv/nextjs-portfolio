@@ -51,9 +51,11 @@ export default function ExperienceSection() {
     }
   ]
   return (
-    <section id="experience" className="bg-dark w-full h-fit p-6 scroll-mt-22">
+    <section id="experience" className="bg-dark w-full h-fit p-6 md:scroll-mt-18">
       <div className="grid grid-cols-1 justify-center w-full gap-4">
-        <h2 className="font-bold text-2xl text-white text-center">Experience</h2>
+        <div className="flex items-center justify-center h-12">
+          <h2 className="font-bold text-2xl text-white">Experience</h2>
+        </div>
         <div className="flex flex-col gap-4">
           {experiences.map((experience: Experiences, index: number) => (
             <div key={index} className="bg-dark-light grid lg:flex justify-between w-full min-h-14 rounded-xl p-6 gap-4">
