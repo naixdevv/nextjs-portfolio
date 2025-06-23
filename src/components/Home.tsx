@@ -1,5 +1,5 @@
-import Image from 'next/image'
-import { ArrowDownToLine } from 'lucide-react'
+import Image from "next/image"
+import { ArrowDownToLine } from "lucide-react"
 
 export default function HomeSection() {
   return (

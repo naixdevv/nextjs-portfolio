@@ -1,4 +1,4 @@
-import { Copyright, Heart } from 'lucide-react'
+import { Copyright, Heart } from "lucide-react"
 
 export default function Footer() {
   return (

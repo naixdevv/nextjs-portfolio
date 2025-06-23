@@ -11,6 +11,14 @@ const compat = new FlatCompat({
 
 const eslintConfig = [
   ...compat.extends("next/core-web-vitals", "next/typescript"),
+  {
+    files: ['**/*.{js,jsx,ts,tsx}'],
+    rules: {
+      quotes: ['error', 'double', { avoidEscape: true }],
+      'jsx-quotes': ['error', 'prefer-double'],
+      'react/no-unescaped-entities': 'off',
+    },
+  },
 ];
 
 export default eslintConfig;

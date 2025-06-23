@@ -1,7 +1,7 @@
 // tailwind.config.js
 module.exports = {
   content: [
-    "./src/**/*.{js,ts,jsx,tsx,html}",
+    './src/**/*.{js,ts,jsx,tsx,html}',
   ],
   theme: {
     extend: {
@@ -12,7 +12,7 @@ module.exports = {
         highlight: '#14FFEC',
       },
       fontFamily: {
-        poppins: "var(--font-poppins)",
+        poppins: 'var(--font-poppins)',
       },
     },
   },
