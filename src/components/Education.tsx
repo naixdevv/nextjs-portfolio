@@ -15,7 +15,7 @@ export default function EducationSection() {
                 width={100}
                 height={100}
                 alt="PNU Logo"
-                className="object-cover"
+                className="w-auto h-auto object-cover"
               />
             </div>
             <div className="flex flex-col gap-2">

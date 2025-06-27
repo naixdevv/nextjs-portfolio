@@ -38,7 +38,7 @@ export default function SkillsSection() {
                   width={64}
                   height={64}
                   alt={skill.alt}
-                  className="transition duration-500 ease-in-out transform hover:scale-105"
+                  className="aspect-square transition duration-500 ease-in-out transform hover:scale-105"
                 />
               </div>
               <p className="text-base text-white text-center">{skill.label}</p>
