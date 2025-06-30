@@ -2,7 +2,7 @@ import { Mail, MapPin } from "lucide-react"
 
 export default function ContactSection() {
   return (
-    <section id="contact" className="bg-[url('/stacked-waves-haikei-3.svg')] bg-no-repeat bg-cover w-full h-fit p-6 md:scroll-mt-18">
+    <section id="contact" className="bg-[url('/background/stacked-waves-haikei-3.svg')] bg-no-repeat bg-cover w-full h-fit p-6 md:scroll-mt-18">
       <div className="grid grid-cols-1 justify-center w-full gap-4">
         <div className="flex items-center justify-center h-12">
           <h2 className="font-bold text-2xl text-white">Contact Me</h2>

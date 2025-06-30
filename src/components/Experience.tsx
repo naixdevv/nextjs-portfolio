@@ -17,7 +17,7 @@ interface Responsibilities {
 export default function ExperienceSection() {
   const experiences: Experiences[] = [
     {
-      logo: "/lemonaide-thailand.jpg",
+      logo: "/file/lemonaide-thailand.jpg",
       company: "Lemon-Aide (Thailand) Co., Ltd.",
       location: "Bangkok",
       position: "Front-End Developer",

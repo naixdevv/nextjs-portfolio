@@ -11,7 +11,7 @@ export default function EducationSection() {
           <div className="bg-dark grid lg:flex w-full min-h-14 rounded-xl p-10 gap-6">
             <div className="flex w-fit h-fit">
               <Image
-                src="/pnu.png"
+                src="/file/pnu.png"
                 width={100}
                 height={100}
                 alt="PNU Logo"

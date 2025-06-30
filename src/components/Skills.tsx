@@ -8,23 +8,24 @@ interface Skills {
 
 export default function SkillsSection() {
   const skills: Skills[] = [
-    { src: "/html.svg", label: "HTML", alt: "HTML Icon" },
-    { src: "/css.svg", label: "CSS", alt: "CSS Icon" },
-    { src: "/javascript.svg", label: "JavaScript", alt: "JavaScript Icon" },
-    { src: "/typescript.svg", label: "TypeScript", alt: "TypeScript Icon" },
-    { src: "/reactjs.svg", label: "React.js", alt: "React.js Icon" },
-    { src: "/nextjs.svg", label: "Next.js", alt: "Next.js Icon" },
-    { src: "/vuejs.svg", label: "Vue.js", alt: "Vue.js Icon" },
-    { src: "/nuxtjs.svg", label: "Nuxt.js", alt: "Nuxt.js Icon" },
-    { src: "/laravel.svg", label: "Laravel", alt: "Laravel Icon" },
-    { src: "/tailwindcss.svg", label: "TailwindCSS", alt: "TailwindCSS Icon" },
-    { src: "/bootstrap.svg", label: "Bootstrap", alt: "Bootstrap Icon" },
-    { src: "/primevue.svg", label: "Primevue", alt: "Primevue Icon" },
-    { src: "/postman.svg", label: "Postman", alt: "Postman Icon" }
+    { src: "/icon/html.svg", label: "HTML", alt: "HTML Icon" },
+    { src: "/icon/css.svg", label: "CSS", alt: "CSS Icon" },
+    { src: "/icon/javascript.svg", label: "JavaScript", alt: "JavaScript Icon" },
+    { src: "/icon/typescript.svg", label: "TypeScript", alt: "TypeScript Icon" },
+    { src: "/icon/reactjs.svg", label: "React.js", alt: "React.js Icon" },
+    { src: "/icon/nextjs.svg", label: "Next.js", alt: "Next.js Icon" },
+    { src: "/icon/vuejs.svg", label: "Vue.js", alt: "Vue.js Icon" },
+    { src: "/icon/nuxtjs.svg", label: "Nuxt.js", alt: "Nuxt.js Icon" },
+    { src: "/icon/expo.svg", label: "Expo", alt: "Expo Icon" },
+    { src: "/icon/laravel.svg", label: "Laravel", alt: "Laravel Icon" },
+    { src: "/icon/tailwindcss.svg", label: "TailwindCSS", alt: "TailwindCSS Icon" },
+    { src: "/icon/bootstrap.svg", label: "Bootstrap", alt: "Bootstrap Icon" },
+    { src: "/icon/primevue.svg", label: "Primevue", alt: "Primevue Icon" },
+    { src: "/icon/postman.svg", label: "Postman", alt: "Postman Icon" }
   ]
 
   return (
-    <section id="skills" className="bg-[url('/stacked-waves-haikei-2.svg')] bg-no-repeat bg-cover w-full h-fit p-6 md:scroll-mt-18">
+    <section id="skills" className="bg-[url('/background/stacked-waves-haikei-2.svg')] bg-no-repeat bg-cover w-full h-fit p-6 md:scroll-mt-18">
       <div className="grid grid-cols-1 justify-center w-full gap-4">
         <div className="flex items-center justify-center h-12">
           <h2 className="font-bold text-2xl text-white">Skills</h2>
