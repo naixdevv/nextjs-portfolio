@@ -1,6 +1,3 @@
-"use client"
-
-// import { useState } from "react"
 import Image from "next/image"
 import { Monitor } from "lucide-react"
 import projectsData from "@/data/projects.json" with { type: "json" }
