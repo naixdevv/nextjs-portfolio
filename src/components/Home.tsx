@@ -17,7 +17,7 @@ export default function HomeSection() {
         <div className="grid justify-center gap-2">
           <h1 className="font-bold text-5xl text-white text-center">Hi, I'm Supanai 👋</h1>
           <p className="text-white text-center">
-            I'm Front-End Developer (React.js, Next.js, Vue.js, Nuxt.js)
+            I'm Front-End Developer
           </p>
           <div className="flex justify-center gap-2">
             <a href="/cv/supanai_resume.pdf" download="supanai_reseme.pdf">
