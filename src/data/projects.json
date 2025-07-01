@@ -71,6 +71,31 @@
     ]
   },
   {
+    "thumbnail": "/portfolio/sneaker-shop/img-01.png",
+    "alt": "Sneaker Shop Image",
+    "link": "",
+    "title": "Sneaker Shop Application - Capstone Project",
+    "description": "A comprehensive e-commerce application that covers all core functionalities related to online shoe sales. \n - Developed using Expo and Laravel \n - Shopping cart system \n - Order management system \n - Cash on delivery and online payment via Omise (Developer Mode) \n - Product review system \n - Online storefront management \n - Product listing system for store owners",
+    "tech": [
+      {
+        "label": "Expo",
+        "icon": "/icon/expo.svg",
+        "alt": "Expo Icon"
+      },
+      {
+        "label": "Laravel",
+        "icon": "/icon/laravel.svg",
+        "alt": "Laravel Icon"
+      }
+    ],
+    "files": [
+      {
+        "src": "/portfolio/sneaker-shop/img-01.png",
+        "alt": "Sneaker Shop Image"
+      }
+    ]
+  },
+  {
     "thumbnail": "/portfolio/body-calc/img-01.png",
     "alt": "Body Calc Image",
     "link": "https://body-calc-naixdevvs-projects.vercel.app",

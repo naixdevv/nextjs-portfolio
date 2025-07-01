@@ -32,7 +32,7 @@ export default function ProjectsSection() {
         </div>
         {projectsData.map((item: Projects, index: number) => (
           <div key={index} className="grid lg:flex w-full">
-            <div className="flex flex-col items-center justify-center bg-dark-light w-full min-h-14 rounded-t-xl lg:rounded-l-xl lg:rounded-tr-none p-6 gap-2">
+            <div className="flex flex-col items-center justify-start bg-dark-light w-full min-h-14 rounded-t-xl lg:rounded-l-xl lg:rounded-tr-none p-6 gap-2">
               <Image
                 src={item.thumbnail}
                 width={200}
@@ -53,7 +53,7 @@ export default function ProjectsSection() {
                 <h1 className="font-bold text-2xl text-accent">
                   {item.title}
                 </h1>
-                <p className="text-base text-white">
+                <p className="text-base text-white whitespace-pre-line">
                   {item.description}
                 </p>
                 <div className="flex flex-wrap gap-2">
