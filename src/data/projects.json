@@ -1,5 +1,30 @@
 [
   {
+    "thumbnail": "/portfolio/dms/img-01.png",
+    "alt": "DMS Image",
+    "link": "",
+    "title": "Dealer Management System (DMS)",
+    "description": "The Dealer Management System is designed to manage the sales of used cars, covering the entire process — from vehicle inventory and auctions to warranty activation, compulsory insurance registration, financing, and report generation.",
+    "tech": [
+      { "label": "Vue.js", "icon": "/icon/vuejs.svg", "alt": "Vue.js Icon" },
+      { "label": "TailwindCSS", "icon": "/icon/tailwindcss.svg", "alt": "TailwindCSS Icon" },
+      { "label": "Primevue", "icon": "/icon/primevue.svg", "alt": "Primevue Icon" },
+      { "label": "Chart.js", "icon": "/icon/chartjs.svg", "alt": "Chart.js Icon" }
+    ],
+    "files": [
+      { "src": "/portfolio/dms/img-01.png", "alt": "DMS Image" },
+      { "src": "/portfolio/dms/img-02.png", "alt": "DMS Image" },
+      { "src": "/portfolio/dms/img-03.png", "alt": "DMS Image" },
+      { "src": "/portfolio/dms/img-04.png", "alt": "DMS Image" },
+      { "src": "/portfolio/dms/img-05.png", "alt": "DMS Image" },
+      { "src": "/portfolio/dms/img-06.png", "alt": "DMS Image" },
+      { "src": "/portfolio/dms/img-07.png", "alt": "DMS Image" },
+      { "src": "/portfolio/dms/img-08.png", "alt": "DMS Image" },
+      { "src": "/portfolio/dms/img-09.png", "alt": "DMS Image" },
+      { "src": "/portfolio/dms/img-10.png", "alt": "DMS Image" }
+    ]
+  },
+  {
     "thumbnail": "/portfolio/body-calc/img-01.png",
     "alt": "Body Calc Image",
     "link": "https://body-calc-naixdevvs-projects.vercel.app",

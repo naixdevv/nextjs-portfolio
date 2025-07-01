@@ -67,6 +67,7 @@ export default function ProjectsSection() {
                         width={20}
                         height={20}
                         alt={tech.alt}
+                        className="aspect-square"
                       />
                       <p className="text-sm text-white">{tech.label}</p>
                     </div>
