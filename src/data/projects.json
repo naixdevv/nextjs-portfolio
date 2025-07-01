@@ -6,22 +6,68 @@
     "title": "Dealer Management System (DMS)",
     "description": "The Dealer Management System is designed to manage the sales of used cars, covering the entire process — from vehicle inventory and auctions to warranty activation, compulsory insurance registration, financing, and report generation.",
     "tech": [
-      { "label": "Vue.js", "icon": "/icon/vuejs.svg", "alt": "Vue.js Icon" },
-      { "label": "TailwindCSS", "icon": "/icon/tailwindcss.svg", "alt": "TailwindCSS Icon" },
-      { "label": "Primevue", "icon": "/icon/primevue.svg", "alt": "Primevue Icon" },
-      { "label": "Chart.js", "icon": "/icon/chartjs.svg", "alt": "Chart.js Icon" }
+      {
+        "label": "Vue.js",
+        "icon": "/icon/vuejs.svg",
+        "alt": "Vue.js Icon"
+      },
+      {
+        "label": "TailwindCSS",
+        "icon": "/icon/tailwindcss.svg",
+        "alt": "TailwindCSS Icon"
+      },
+      {
+        "label": "Primevue",
+        "icon": "/icon/primevue.svg",
+        "alt": "Primevue Icon"
+      },
+      {
+        "label": "Chart.js",
+        "icon": "/icon/chartjs.svg",
+        "alt": "Chart.js Icon"
+      }
     ],
     "files": [
-      { "src": "/portfolio/dms/img-01.png", "alt": "DMS Image" },
-      { "src": "/portfolio/dms/img-02.png", "alt": "DMS Image" },
-      { "src": "/portfolio/dms/img-03.png", "alt": "DMS Image" },
-      { "src": "/portfolio/dms/img-04.png", "alt": "DMS Image" },
-      { "src": "/portfolio/dms/img-05.png", "alt": "DMS Image" },
-      { "src": "/portfolio/dms/img-06.png", "alt": "DMS Image" },
-      { "src": "/portfolio/dms/img-07.png", "alt": "DMS Image" },
-      { "src": "/portfolio/dms/img-08.png", "alt": "DMS Image" },
-      { "src": "/portfolio/dms/img-09.png", "alt": "DMS Image" },
-      { "src": "/portfolio/dms/img-10.png", "alt": "DMS Image" }
+      {
+        "src": "/portfolio/dms/img-01.png",
+        "alt": "DMS Image"
+      },
+      {
+        "src": "/portfolio/dms/img-02.png",
+        "alt": "DMS Image"
+      },
+      {
+        "src": "/portfolio/dms/img-03.png",
+        "alt": "DMS Image"
+      },
+      {
+        "src": "/portfolio/dms/img-04.png",
+        "alt": "DMS Image"
+      },
+      {
+        "src": "/portfolio/dms/img-05.png",
+        "alt": "DMS Image"
+      },
+      {
+        "src": "/portfolio/dms/img-06.png",
+        "alt": "DMS Image"
+      },
+      {
+        "src": "/portfolio/dms/img-07.png",
+        "alt": "DMS Image"
+      },
+      {
+        "src": "/portfolio/dms/img-08.png",
+        "alt": "DMS Image"
+      },
+      {
+        "src": "/portfolio/dms/img-09.png",
+        "alt": "DMS Image"
+      },
+      {
+        "src": "/portfolio/dms/img-10.png",
+        "alt": "DMS Image"
+      }
     ]
   },
   {
@@ -31,15 +77,39 @@
     "title": "BodyCalc - Mini Project",
     "description": "This project is designed to help users understand and calculate key health indicators—BMI (Body Mass Index), BMR (Basal Metabolic Rate), and TDEE (Total Daily Energy Expenditure). By inputting basic personal data such as weight, height, age, gender, and activity level, users can quickly receive detailed insights into their current health status. \nThe goal of this project is to provide a simple yet informative tool that promotes better health awareness and supports more effective nutrition or fitness planning.",
     "tech": [
-      { "label": "Next.js", "icon": "/icon/nextjs.svg", "alt": "Next.js Icon" },
-      { "label": "TailwindCSS", "icon": "/icon/tailwindcss.svg", "alt": "TailwindCSS Icon" },
-      { "label": "Motion", "icon": "/icon/motion.svg", "alt": "Motion Icon" }
+      {
+        "label": "Next.js",
+        "icon": "/icon/nextjs.svg",
+        "alt": "Next.js Icon"
+      },
+      {
+        "label": "TailwindCSS",
+        "icon": "/icon/tailwindcss.svg",
+        "alt": "TailwindCSS Icon"
+      },
+      {
+        "label": "Motion",
+        "icon": "/icon/motion.svg",
+        "alt": "Motion Icon"
+      }
     ],
     "files": [
-      { "src": "/portfolio/body-calc/img-01.png", "alt": "Body Calc Image" },
-      { "src": "/portfolio/body-calc/img-01.png", "alt": "Body Calc Image" },
-      { "src": "/portfolio/body-calc/img-01.png", "alt": "Body Calc Image" },
-      { "src": "/portfolio/body-calc/img-01.png", "alt": "Body Calc Image" }
+      {
+        "src": "/portfolio/body-calc/img-01.png",
+        "alt": "Body Calc Image"
+      },
+      {
+        "src": "/portfolio/body-calc/img-01.png",
+        "alt": "Body Calc Image"
+      },
+      {
+        "src": "/portfolio/body-calc/img-01.png",
+        "alt": "Body Calc Image"
+      },
+      {
+        "src": "/portfolio/body-calc/img-01.png",
+        "alt": "Body Calc Image"
+      }
     ]
   },
   {
@@ -49,21 +119,61 @@
     "title": "Halal Insight",
     "description": "The Halal Insight application is designed to showcase various locations across Thailand — including meeting rooms, mosques, restaurants, and cultural centers — to make it easier for users to explore, travel, and discover places of interest.",
     "tech": [
-      { "label": "Expo", "icon": "/icon/expo.svg", "alt": "Expo Icon" }
+      {
+        "label": "Expo",
+        "icon": "/icon/expo.svg",
+        "alt": "Expo Icon"
+      }
     ],
     "files": [
-      { "src": "/portfolio/halal-insight/img-01.png", "alt": "Halal Insight Image" },
-      { "src": "/portfolio/halal-insight/img-02.png", "alt": "Halal Insight Image" },
-      { "src": "/portfolio/halal-insight/img-03.png", "alt": "Halal Insight Image" },
-      { "src": "/portfolio/halal-insight/img-04.png", "alt": "Halal Insight Image" },
-      { "src": "/portfolio/halal-insight/img-05.png", "alt": "Halal Insight Image" },
-      { "src": "/portfolio/halal-insight/img-06.png", "alt": "Halal Insight Image" },
-      { "src": "/portfolio/halal-insight/img-07.png", "alt": "Halal Insight Image" },
-      { "src": "/portfolio/halal-insight/img-08.png", "alt": "Halal Insight Image" },
-      { "src": "/portfolio/halal-insight/img-09.png", "alt": "Halal Insight Image" },
-      { "src": "/portfolio/halal-insight/img-10.png", "alt": "Halal Insight Image" },
-      { "src": "/portfolio/halal-insight/img-11.png", "alt": "Halal Insight Image" },
-      { "src": "/portfolio/halal-insight/img-12.png", "alt": "Halal Insight Image" }
+      {
+        "src": "/portfolio/halal-insight/img-01.png",
+        "alt": "Halal Insight Image"
+      },
+      {
+        "src": "/portfolio/halal-insight/img-02.png",
+        "alt": "Halal Insight Image"
+      },
+      {
+        "src": "/portfolio/halal-insight/img-03.png",
+        "alt": "Halal Insight Image"
+      },
+      {
+        "src": "/portfolio/halal-insight/img-04.png",
+        "alt": "Halal Insight Image"
+      },
+      {
+        "src": "/portfolio/halal-insight/img-05.png",
+        "alt": "Halal Insight Image"
+      },
+      {
+        "src": "/portfolio/halal-insight/img-06.png",
+        "alt": "Halal Insight Image"
+      },
+      {
+        "src": "/portfolio/halal-insight/img-07.png",
+        "alt": "Halal Insight Image"
+      },
+      {
+        "src": "/portfolio/halal-insight/img-08.png",
+        "alt": "Halal Insight Image"
+      },
+      {
+        "src": "/portfolio/halal-insight/img-09.png",
+        "alt": "Halal Insight Image"
+      },
+      {
+        "src": "/portfolio/halal-insight/img-10.png",
+        "alt": "Halal Insight Image"
+      },
+      {
+        "src": "/portfolio/halal-insight/img-11.png",
+        "alt": "Halal Insight Image"
+      },
+      {
+        "src": "/portfolio/halal-insight/img-12.png",
+        "alt": "Halal Insight Image"
+      }
     ]
   },
   {
@@ -73,24 +183,74 @@
     "title": "Student Class - Mini Project",
     "description": "The Student Classroom System is developed to enhance classroom-based education by providing features such as classroom creation, course setup, group assignments, homework distribution and submission, as well as grading tools for instructors.",
     "tech": [
-      { "label": "Laravel", "icon": "/icon/laravel.svg", "alt": "Laravel Icon" },
-      { "label": "Bootstrap", "icon": "/icon/bootstrap.svg", "alt": "Bootstrap Icon" }
+      {
+        "label": "Laravel",
+        "icon": "/icon/laravel.svg",
+        "alt": "Laravel Icon"
+      },
+      {
+        "label": "Bootstrap",
+        "icon": "/icon/bootstrap.svg",
+        "alt": "Bootstrap Icon"
+      }
     ],
     "files": [
-      { "src": "/portfolio/student-class/img-01.png", "alt": "Student Class Image" },
-      { "src": "/portfolio/student-class/img-02.png", "alt": "Student Class Image" },
-      { "src": "/portfolio/student-class/img-03.png", "alt": "Student Class Image" },
-      { "src": "/portfolio/student-class/img-04.png", "alt": "Student Class Image" },
-      { "src": "/portfolio/student-class/img-05.png", "alt": "Student Class Image" },
-      { "src": "/portfolio/student-class/img-06.png", "alt": "Student Class Image" },
-      { "src": "/portfolio/student-class/img-07.png", "alt": "Student Class Image" },
-      { "src": "/portfolio/student-class/img-08.png", "alt": "Student Class Image" },
-      { "src": "/portfolio/student-class/img-09.png", "alt": "Student Class Image" },
-      { "src": "/portfolio/student-class/img-10.png", "alt": "Student Class Image" },
-      { "src": "/portfolio/student-class/img-11.png", "alt": "Student Class Image" },
-      { "src": "/portfolio/student-class/img-12.png", "alt": "Student Class Image" },
-      { "src": "/portfolio/student-class/img-13.png", "alt": "Student Class Image" },
-      { "src": "/portfolio/student-class/img-14.png", "alt": "Student Class Image" }
+      {
+        "src": "/portfolio/student-class/img-01.png",
+        "alt": "Student Class Image"
+      },
+      {
+        "src": "/portfolio/student-class/img-02.png",
+        "alt": "Student Class Image"
+      },
+      {
+        "src": "/portfolio/student-class/img-03.png",
+        "alt": "Student Class Image"
+      },
+      {
+        "src": "/portfolio/student-class/img-04.png",
+        "alt": "Student Class Image"
+      },
+      {
+        "src": "/portfolio/student-class/img-05.png",
+        "alt": "Student Class Image"
+      },
+      {
+        "src": "/portfolio/student-class/img-06.png",
+        "alt": "Student Class Image"
+      },
+      {
+        "src": "/portfolio/student-class/img-07.png",
+        "alt": "Student Class Image"
+      },
+      {
+        "src": "/portfolio/student-class/img-08.png",
+        "alt": "Student Class Image"
+      },
+      {
+        "src": "/portfolio/student-class/img-09.png",
+        "alt": "Student Class Image"
+      },
+      {
+        "src": "/portfolio/student-class/img-10.png",
+        "alt": "Student Class Image"
+      },
+      {
+        "src": "/portfolio/student-class/img-11.png",
+        "alt": "Student Class Image"
+      },
+      {
+        "src": "/portfolio/student-class/img-12.png",
+        "alt": "Student Class Image"
+      },
+      {
+        "src": "/portfolio/student-class/img-13.png",
+        "alt": "Student Class Image"
+      },
+      {
+        "src": "/portfolio/student-class/img-14.png",
+        "alt": "Student Class Image"
+      }
     ]
   },
   {
@@ -100,22 +260,66 @@
     "title": "Timesport Admin - Mini Project",
     "description": "The Timesport Admin System was developed to simplify the reservation process. As online booking becomes increasingly popular, having a system that allows users to reserve a spot, check departure times, and see van availability offers a more convenient and efficient experience.",
     "tech": [
-      { "label": "Laravel", "icon": "/icon/laravel.svg", "alt": "Laravel Icon" },
-      { "label": "Bootstrap", "icon": "/icon/bootstrap.svg", "alt": "Bootstrap Icon" }
+      {
+        "label": "Laravel",
+        "icon": "/icon/laravel.svg",
+        "alt": "Laravel Icon"
+      },
+      {
+        "label": "Bootstrap",
+        "icon": "/icon/bootstrap.svg",
+        "alt": "Bootstrap Icon"
+      }
     ],
     "files": [
-      { "src": "/portfolio/timesport-admin/img-01.png", "alt": "Timesport Admin Image" },
-      { "src": "/portfolio/timesport-admin/img-02.png", "alt": "Timesport Admin Image" },
-      { "src": "/portfolio/timesport-admin/img-03.png", "alt": "Timesport Admin Image" },
-      { "src": "/portfolio/timesport-admin/img-04.png", "alt": "Timesport Admin Image" },
-      { "src": "/portfolio/timesport-admin/img-05.png", "alt": "Timesport Admin Image" },
-      { "src": "/portfolio/timesport-admin/img-06.png", "alt": "Timesport Admin Image" },
-      { "src": "/portfolio/timesport-admin/img-07.png", "alt": "Timesport Admin Image" },
-      { "src": "/portfolio/timesport-admin/img-08.png", "alt": "Timesport Admin Image" },
-      { "src": "/portfolio/timesport-admin/img-09.png", "alt": "Timesport Admin Image" },
-      { "src": "/portfolio/timesport-admin/img-10.png", "alt": "Timesport Admin Image" },
-      { "src": "/portfolio/timesport-admin/img-11.png", "alt": "Timesport Admin Image" },
-      { "src": "/portfolio/timesport-admin/img-12.png", "alt": "Timesport Admin Image" }
+      {
+        "src": "/portfolio/timesport-admin/img-01.png",
+        "alt": "Timesport Admin Image"
+      },
+      {
+        "src": "/portfolio/timesport-admin/img-02.png",
+        "alt": "Timesport Admin Image"
+      },
+      {
+        "src": "/portfolio/timesport-admin/img-03.png",
+        "alt": "Timesport Admin Image"
+      },
+      {
+        "src": "/portfolio/timesport-admin/img-04.png",
+        "alt": "Timesport Admin Image"
+      },
+      {
+        "src": "/portfolio/timesport-admin/img-05.png",
+        "alt": "Timesport Admin Image"
+      },
+      {
+        "src": "/portfolio/timesport-admin/img-06.png",
+        "alt": "Timesport Admin Image"
+      },
+      {
+        "src": "/portfolio/timesport-admin/img-07.png",
+        "alt": "Timesport Admin Image"
+      },
+      {
+        "src": "/portfolio/timesport-admin/img-08.png",
+        "alt": "Timesport Admin Image"
+      },
+      {
+        "src": "/portfolio/timesport-admin/img-09.png",
+        "alt": "Timesport Admin Image"
+      },
+      {
+        "src": "/portfolio/timesport-admin/img-10.png",
+        "alt": "Timesport Admin Image"
+      },
+      {
+        "src": "/portfolio/timesport-admin/img-11.png",
+        "alt": "Timesport Admin Image"
+      },
+      {
+        "src": "/portfolio/timesport-admin/img-12.png",
+        "alt": "Timesport Admin Image"
+      }
     ]
   },
   {
@@ -125,21 +329,62 @@
     "title": "SMC Admin - Mini Project",
     "description": "The SMC Admin System was developed to facilitate convenient scheduling for both patients and doctors, as well as to generate appointment reports.",
     "tech": [
-      { "label": "Laravel", "icon": "/icon/laravel.svg", "alt": "Laravel Icon" },
-      { "label": "Bootstrap", "icon": "/icon/bootstrap.svg", "alt": "Bootstrap Icon" }
+      {
+        "label": "Laravel",
+        "icon": "/icon/laravel.svg",
+        "alt": "Laravel Icon"
+      },
+      {
+        "label": "Bootstrap",
+        "icon": "/icon/bootstrap.svg",
+        "alt": "Bootstrap Icon"
+      }
     ],
     "files": [
-      { "src": "/portfolio/smc-admin/img-01.png", "alt": "SMC Admin Image" },
-      { "src": "/portfolio/smc-admin/img-02.png", "alt": "SMC Admin Image" },
-      { "src": "/portfolio/smc-admin/img-03.png", "alt": "SMC Admin Image" },
-      { "src": "/portfolio/smc-admin/img-04.png", "alt": "SMC Admin Image" },
-      { "src": "/portfolio/smc-admin/img-05.png", "alt": "SMC Admin Image" },
-      { "src": "/portfolio/smc-admin/img-06.png", "alt": "SMC Admin Image" },
-      { "src": "/portfolio/smc-admin/img-07.png", "alt": "SMC Admin Image" },
-      { "src": "/portfolio/smc-admin/img-08.png", "alt": "SMC Admin Image" },
-      { "src": "/portfolio/smc-admin/img-09.png", "alt": "SMC Admin Image" },
-      { "src": "/portfolio/smc-admin/img-10.png", "alt": "SMC Admin Image" },
-      { "src": "/portfolio/smc-admin/img-11.png", "alt": "SMC Admin Image" }
+      {
+        "src": "/portfolio/smc-admin/img-01.png",
+        "alt": "SMC Admin Image"
+      },
+      {
+        "src": "/portfolio/smc-admin/img-02.png",
+        "alt": "SMC Admin Image"
+      },
+      {
+        "src": "/portfolio/smc-admin/img-03.png",
+        "alt": "SMC Admin Image"
+      },
+      {
+        "src": "/portfolio/smc-admin/img-04.png",
+        "alt": "SMC Admin Image"
+      },
+      {
+        "src": "/portfolio/smc-admin/img-05.png",
+        "alt": "SMC Admin Image"
+      },
+      {
+        "src": "/portfolio/smc-admin/img-06.png",
+        "alt": "SMC Admin Image"
+      },
+      {
+        "src": "/portfolio/smc-admin/img-07.png",
+        "alt": "SMC Admin Image"
+      },
+      {
+        "src": "/portfolio/smc-admin/img-08.png",
+        "alt": "SMC Admin Image"
+      },
+      {
+        "src": "/portfolio/smc-admin/img-09.png",
+        "alt": "SMC Admin Image"
+      },
+      {
+        "src": "/portfolio/smc-admin/img-10.png",
+        "alt": "SMC Admin Image"
+      },
+      {
+        "src": "/portfolio/smc-admin/img-11.png",
+        "alt": "SMC Admin Image"
+      }
     ]
   },
   {
@@ -149,25 +394,78 @@
     "title": "Fruit Admin - Mini Project",
     "description": "The Fruit Admin System was developed to provide convenience for local farmers and small-scale vendors in managing and selling their produce online.",
     "tech": [
-      { "label": "Laravel", "icon": "/icon/laravel.svg", "alt": "Laravel Icon" },
-      { "label": "Bootstrap", "icon": "/icon/bootstrap.svg", "alt": "Bootstrap Icon" }
+      {
+        "label": "Laravel",
+        "icon": "/icon/laravel.svg",
+        "alt": "Laravel Icon"
+      },
+      {
+        "label": "Bootstrap",
+        "icon": "/icon/bootstrap.svg",
+        "alt": "Bootstrap Icon"
+      }
     ],
     "files": [
-      { "src": "/portfolio/fruit-admin/img-01.png", "alt": "Fruit Admin Image" },
-      { "src": "/portfolio/fruit-admin/img-02.png", "alt": "Fruit Admin Image" },
-      { "src": "/portfolio/fruit-admin/img-03.png", "alt": "Fruit Admin Image" },
-      { "src": "/portfolio/fruit-admin/img-04.png", "alt": "Fruit Admin Image" },
-      { "src": "/portfolio/fruit-admin/img-05.png", "alt": "Fruit Admin Image" },
-      { "src": "/portfolio/fruit-admin/img-06.png", "alt": "Fruit Admin Image" },
-      { "src": "/portfolio/fruit-admin/img-07.png", "alt": "Fruit Admin Image" },
-      { "src": "/portfolio/fruit-admin/img-08.png", "alt": "Fruit Admin Image" },
-      { "src": "/portfolio/fruit-admin/img-09.png", "alt": "Fruit Admin Image" },
-      { "src": "/portfolio/fruit-admin/img-10.png", "alt": "Fruit Admin Image" },
-      { "src": "/portfolio/fruit-admin/img-11.png", "alt": "Fruit Admin Image" },
-      { "src": "/portfolio/fruit-admin/img-12.png", "alt": "Fruit Admin Image" },
-      { "src": "/portfolio/fruit-admin/img-13.png", "alt": "Fruit Admin Image" },
-      { "src": "/portfolio/fruit-admin/img-14.png", "alt": "Fruit Admin Image" },
-      { "src": "/portfolio/fruit-admin/img-15.png", "alt": "Fruit Admin Image" }
+      {
+        "src": "/portfolio/fruit-admin/img-01.png",
+        "alt": "Fruit Admin Image"
+      },
+      {
+        "src": "/portfolio/fruit-admin/img-02.png",
+        "alt": "Fruit Admin Image"
+      },
+      {
+        "src": "/portfolio/fruit-admin/img-03.png",
+        "alt": "Fruit Admin Image"
+      },
+      {
+        "src": "/portfolio/fruit-admin/img-04.png",
+        "alt": "Fruit Admin Image"
+      },
+      {
+        "src": "/portfolio/fruit-admin/img-05.png",
+        "alt": "Fruit Admin Image"
+      },
+      {
+        "src": "/portfolio/fruit-admin/img-06.png",
+        "alt": "Fruit Admin Image"
+      },
+      {
+        "src": "/portfolio/fruit-admin/img-07.png",
+        "alt": "Fruit Admin Image"
+      },
+      {
+        "src": "/portfolio/fruit-admin/img-08.png",
+        "alt": "Fruit Admin Image"
+      },
+      {
+        "src": "/portfolio/fruit-admin/img-09.png",
+        "alt": "Fruit Admin Image"
+      },
+      {
+        "src": "/portfolio/fruit-admin/img-10.png",
+        "alt": "Fruit Admin Image"
+      },
+      {
+        "src": "/portfolio/fruit-admin/img-11.png",
+        "alt": "Fruit Admin Image"
+      },
+      {
+        "src": "/portfolio/fruit-admin/img-12.png",
+        "alt": "Fruit Admin Image"
+      },
+      {
+        "src": "/portfolio/fruit-admin/img-13.png",
+        "alt": "Fruit Admin Image"
+      },
+      {
+        "src": "/portfolio/fruit-admin/img-14.png",
+        "alt": "Fruit Admin Image"
+      },
+      {
+        "src": "/portfolio/fruit-admin/img-15.png",
+        "alt": "Fruit Admin Image"
+      }
     ]
   }
 ]

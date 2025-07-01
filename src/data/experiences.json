@@ -1,0 +1,86 @@
+[
+  {
+    "logo": "/file/lemonaide-thailand.jpg",
+    "company": "Lemon-Aide (Thailand) Co., Ltd.",
+    "location": "Bangkok",
+    "position": "Front-End Developer",
+    "responsibilities": [
+      {
+        "description": "Translated UI designs from Figma into functional, pixel-perfect front-end code."
+      },
+      {
+        "description": "Developed and maintained CRM and CMS systems using Vue.js, Nuxt.js, TailwindCSS, and PrimeVue."
+      },
+      {
+        "description": "Ensured responsive design across various devices and screen sizes for a seamless user experience."
+      },
+      {
+        "description": "Implemented new features and made enhancements based on client and product requirements."
+      },
+      {
+        "description": "Maintained clean, efficient, and well-structured code while monitoring system performance."
+      },
+      {
+        "description": "Collaborated effectively with Product Managers, QA Engineers, Backend Developers, and UX/UI Designers."
+      },
+      {
+        "description": "Mentored and supported intern developers by assigning tasks and guiding them through their projects."
+      }
+    ],
+    "startDate": "August 2022",
+    "endDate": "May 2025"
+  },
+  {
+    "logo": null,
+    "company": "Noob Corporation (Thailand) Co., Ltd.",
+    "location": "Bangkok",
+    "position": "Full-Stack Developer",
+    "responsibilities": [
+      {
+        "description": "Developed web and mobile applications based on Figma designs, ensuring accuracy and responsiveness."
+      },
+      {
+        "description": "Built and maintained social media and entertainment platforms supporting video and image content."
+      },
+      {
+        "description": "Implemented systems using modern technologies such as Next.js, Expo, Laravel, Tailwind CSS, Socket.io, and Node.js."
+      },
+      {
+        "description": "Developed new features and modified existing ones based on user requirements and feedback."
+      },
+      {
+        "description": "Ensured cross-device responsive design for seamless user experience."
+      },
+      {
+        "description": "Worked fully remotely, collaborating with the team in a 100% work-from-home environment."
+      }
+    ],
+    "startDate": "July 2020",
+    "endDate": "July 2022"
+  },
+  {
+    "logo": "/file/pinsouq.jpg",
+    "company": "HAS ORDER COMPANY LIMITED",
+    "location": "Yala",
+    "position": "Front-End Developer - Cooperative Education",
+    "responsibilities": [
+      {
+        "description": "Developed a responsive web application using React.js, Redux and Bootstrap"
+      },
+      {
+        "description": "Designed user interface for the shopping cart functionality."
+      },
+      {
+        "description": "Designed user interface for the order management system."
+      },
+      {
+        "description": "Designed user interface for the product review feature."
+      },
+      {
+        "description": "Collaborated closely with the design team to ensure consistency and usability."
+      }
+    ],
+    "startDate": "August 2018",
+    "endDate": "December 2018"
+  }
+]
