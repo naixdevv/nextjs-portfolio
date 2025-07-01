@@ -48,7 +48,21 @@ export default function ExperienceSection() {
       ],
       startDate: "July 2020",
       endDate: "July 2022"
-    }
+    },
+    {
+      logo: "/file/pinsouq.jpg",
+      company: "HAS ORDER COMPANY LIMITED",
+      location: "Yala",
+      position: "Front-End Developer - Cooperative Education",
+      responsibilities: [
+        { description: "Designed user interface for the shopping cart functionality." },
+        { description: "Designed user interface for the order management system." },
+        { description: "Designed user interface for the product review feature." },
+        { description: "Collaborated closely with the design team to ensure consistency and usability." }
+      ],
+      startDate: "August 2018",
+      endDate: "December 2018"
+    },
   ]
   return (
     <section id="experience" className="bg-dark w-full h-fit p-6 md:scroll-mt-18">
