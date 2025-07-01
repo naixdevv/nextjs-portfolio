@@ -7,7 +7,7 @@ export default function HomeSection() {
       <div className="grid justify-center w-full gap-4">
         <div className="flex justify-center">
           <Image
-            src="/file/my-profile.jpg"
+            src="/file/profile.jpg"
             width={200}
             height={200}
             alt="My Profile"
