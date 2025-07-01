@@ -3,7 +3,7 @@ import Image from "next/image"
 export default function EducationSection() {
   return (
     <section id="education" className="bg-accent w-full h-fit p-6 md:scroll-mt-18">
-      <div className="grid grid-cols-1 justify-center w-full gap-4">
+      <div className="grid grid-cols-1 justify-center w-full animate-slide-up-fade [animation-delay:1.5s] gap-4">
         <div className="flex items-center justify-center h-12">
           <h2 className="font-bold text-2xl text-white">Education</h2>
         </div>

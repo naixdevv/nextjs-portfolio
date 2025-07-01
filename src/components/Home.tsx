@@ -5,7 +5,7 @@ export default function HomeSection() {
   return (
     <section id="home" className="bg-[url('/background/stacked-waves-haikei-1.svg')] bg-no-repeat bg-cover w-full h-fit pt-22 pb-6 px-6 md:scroll-mt-18">
       <div className="grid justify-center w-full gap-4">
-        <div className="flex justify-center">
+        <div className="flex justify-center animate-zoom-in">
           <Image
             src="/file/profile.png"
             width={200}
@@ -14,7 +14,7 @@ export default function HomeSection() {
             className="object-cover border-4 border-highlight rounded-full aspect-square"
           />
         </div>
-        <div className="grid justify-center gap-2">
+        <div className="grid justify-center animate-slide-up-fade gap-2">
           <h1 className="font-bold text-5xl text-white text-center">Hi, I'm Supanai 👋</h1>
           <p className="text-white text-center">
             I'm Front-End Developer
