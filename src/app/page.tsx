@@ -1,12 +1,12 @@
-import Header from "@/components/Header";
-import Footer from "@/components/Footer";
-import HomeSection from "@/components/Home";
-import AboutSection from "@/components/About";
-import ProjectsSection from "@/components/Projects";
-import SkillsSection from "@/components/Skills";
-import ExperienceSection from "@/components/Experience";
-import EducationSection from "@/components/Education";
-import ContactSection from "@/components/Contact";
+import Header from "@/components/Header"
+import Footer from "@/components/Footer"
+import HomeSection from "@/components/Home"
+import AboutSection from "@/components/About"
+import ProjectsSection from "@/components/Projects"
+import SkillsSection from "@/components/Skills"
+import ExperienceSection from "@/components/Experience"
+import EducationSection from "@/components/Education"
+import ContactSection from "@/components/Contact"
 
 export default function Home() {
   return (
@@ -23,5 +23,5 @@ export default function Home() {
       </main>
       <Footer />
     </div>
-  );
+  )
 }
