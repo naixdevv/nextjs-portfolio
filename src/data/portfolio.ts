@@ -45,6 +45,9 @@ export const SKILLS: Skill[] = [
   { src: "/icon/bootstrap.svg", label: "Bootstrap", alt: "Bootstrap Icon", category: "Styling & UI" },
   { src: "/icon/primevue.svg", label: "PrimeVue", alt: "PrimeVue Icon", category: "Styling & UI" },
   { src: "/icon/laravel.svg", label: "Laravel", alt: "Laravel Icon", category: "Backend & Tools" },
+  { src: "/icon/nodejs.svg", label: "Node.js", alt: "Node.js Icon", category: "Backend & Tools" },
+  { src: "/icon/firebase.svg", label: "Firebase", alt: "Firebase Icon", category: "Backend & Tools" },
+  { src: "/icon/websocket.svg", label: "WebSocket", alt: "WebSocket Icon", category: "Backend & Tools" },
   { src: "/icon/postman.svg", label: "Postman", alt: "Postman Icon", category: "Backend & Tools" },
   { src: "/icon/ai.svg", label: "AI", alt: "AI Icon", category: "Backend & Tools" },
 ]
