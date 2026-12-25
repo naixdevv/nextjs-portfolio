@@ -183,6 +183,16 @@ export const TRANSLATIONS: Record<Locale, LocalizedText> = {
       demo: "ดูตัวอย่าง",
       screenshotOf: (current, total) => `ภาพที่ ${current} จาก ${total}`,
       items: {
+        "Hafiz Flow": {
+          title: "Hafiz Flow (ฮาฟิซ โฟลว์)",
+          description:
+            "แอพพลิเคชัน Flutter แบบ Offline-first พร้อม Apple Watch Companion App & WidgetKit สำหรับการฝึกอ่าน ฟังเสียง ท่องจำอัลกุรอาน และปฏิบัติศาสนกิจประจำวัน\n- ครบ 114 ซูเราะฮ์ พร้อมภาษาไทย อังกฤษ อาหรับ และคำอ่านรูมี\n- เวลาละหมาดแบบออฟไลน์ แจ้งเตือนอาซาน และเข็มทิศกิบลัต 3 มิติ\n- เครื่องเล่นเสียงอัลกุรอานและตัสเบียะฮ์ดิจิทัล\n- รองรับ watchOS และ WidgetKit ผ่าน WatchConnectivity",
+        },
+        "FitForThem": {
+          title: "FitForThem (ฟิตเพื่อลูก)",
+          description:
+            "แอพพลิเคชัน Flutter แบบ Offline-first สำหรับบันทึกการลดไขมันและเวทเทรนนิ่ง ออกแบบเพื่อคุณพ่อคุณแม่ด้วยดีไซน์ Monochromatic Minimalist (Light/Dark Mode)\n- คำนวณ BMR, TDEE, แคลอรี่ลดไขมัน และสัดส่วนสารอาหารแบบ Real-time\n- บันทึกสารอาหารรายวันและตารางเวทพร้อมคำนวณ Total Volume\n- กราฟแนวโน้มน้ำหนัก 7-Day Moving Average และบันทึกสัดส่วนร่างกาย\n- จัดเก็บข้อมูลใน SQLite พร้อม Export/Import ไฟล์สำรอง .json",
+        },
         "Dealer Management System (DMS)": {
           title: "ระบบจัดการตัวแทนจำหน่ายรถยนต์ (DMS)",
           description:
@@ -193,11 +203,6 @@ export const TRANSLATIONS: Record<Locale, LocalizedText> = {
           description:
             "แอปพลิเคชันอีคอมเมิร์ซสำหรับขายรองเท้าออนไลน์แบบครบวงจร\n- พัฒนาด้วย Expo และ Laravel\n- ระบบตะกร้าสินค้า\n- ระบบจัดการคำสั่งซื้อ\n- รองรับเก็บเงินปลายทางและชำระออนไลน์ผ่าน Omise (Developer Mode)\n- ระบบรีวิวสินค้า\n- ระบบจัดการหน้าร้านออนไลน์และรายการสินค้าสำหรับเจ้าของร้าน",
         },
-        "BodyCalc - Mini Project": {
-          title: "BodyCalc - เครื่องคำนวณสุขภาพ (Mini Project)",
-          description:
-            "เว็บแอปสำหรับคำนวณค่าดัชนีสุขภาพสำคัญ ได้แก่ BMI, BMR และ TDEE โดยกรอกข้อมูลพื้นฐานอย่างน้ำหนัก ส่วนสูง อายุ เพศ และระดับกิจกรรม เพื่อช่วยวางแผนโภชนาการและการออกกำลังกายได้อย่างเหมาะสม",
-        },
         "Halal Insight": {
           title: "Halal Insight",
           description:
@@ -207,21 +212,6 @@ export const TRANSLATIONS: Record<Locale, LocalizedText> = {
           title: "ระบบจัดการห้องเรียนออนไลน์ (Mini Project)",
           description:
             "ระบบสนับสนุนการเรียนการสอนในห้องเรียน รองรับการสร้างห้องเรียน ตั้งค่าคอร์สเรียน การจัดกลุ่ม การมอบหมายและส่งการบ้าน รวมถึงเครื่องมือให้คะแนนสำหรับผู้สอน",
-        },
-        "Timesport Admin - Mini Project": {
-          title: "Timesport Admin - ระบบจัดการจองรถตู้ (Mini Project)",
-          description:
-            "ระบบจัดการการจองที่นั่งรถตู้ออนไลน์ ช่วยให้ผู้ใช้สามารถจองที่นั่ง ตรวจสอบเวลารถออก และเช็กจำนวนที่นั่งว่างได้อย่างสะดวกและรวดเร็ว",
-        },
-        "SMC Admin - Mini Project": {
-          title: "SMC Admin - ระบบนัดหมายคลินิก (Mini Project)",
-          description:
-            "ระบบบริหารจัดการตารางนัดหมายสำหรับผู้ป่วยและแพทย์ พร้อมระบบออกรายงานสรุปการนัดหมาย",
-        },
-        "Fruit Admin - Mini Project": {
-          title: "Fruit Admin - ระบบจัดการร้านผลไม้ออนไลน์ (Mini Project)",
-          description:
-            "ระบบช่วยเกษตรกรและผู้ค้ารายย่อยในการจัดการสต็อกและจำหน่ายผลผลิตทางการเกษตรผ่านช่องทางออนไลน์",
         },
       },
     },
