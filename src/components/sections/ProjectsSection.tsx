@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react"
 import Image from "next/image"
 import { ChevronLeft, ChevronRight, ExternalLink, Images, X } from "lucide-react"
+import Reveal from "@/components/ui/Reveal"
 import SectionHeader from "@/components/ui/SectionHeader"
 import { useLocale } from "@/components/ui/LocaleProvider"
 import projectsData from "@/data/projects.json" with { type: "json" }
@@ -44,11 +45,13 @@ export default function ProjectsSection() {
   return (
     <section id="projects" className="py-20 px-6 bg-surface-elevated/50 border-y border-border scroll-mt-20">
       <div className="mx-auto max-w-5xl">
-        <SectionHeader
-          index={t.projects.index}
-          title={t.projects.title}
-          subtitle={t.projects.subtitle}
-        />
+        <Reveal>
+          <SectionHeader
+            index={t.projects.index}
+            title={t.projects.title}
+            subtitle={t.projects.subtitle}
+          />
+        </Reveal>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           {projects.map((project, index) => {
@@ -57,10 +60,8 @@ export default function ProjectsSection() {
             const description = localized?.description ?? project.description
 
             return (
-              <article
-                key={project.title + index}
-                className="group flex flex-col rounded-2xl bg-surface border border-border overflow-hidden hover:border-primary/40 hover:shadow-xl hover:shadow-primary/5 transition-all duration-300"
-              >
+              <Reveal key={project.title + index} delay={(index % 2) * 0.08}>
+                <article className="h-full group flex flex-col rounded-2xl bg-surface border border-border overflow-hidden hover:border-primary/40 hover:shadow-xl hover:shadow-primary/5 transition-all duration-300">
                 <button
                   type="button"
                   onClick={() => openGallery(project, 0)}
@@ -123,6 +124,7 @@ export default function ProjectsSection() {
                   </div>
                 </div>
               </article>
+              </Reveal>
             )
           })}
         </div>

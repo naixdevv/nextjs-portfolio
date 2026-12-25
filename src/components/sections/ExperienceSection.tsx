@@ -2,6 +2,7 @@
 
 import Image from "next/image"
 import { Briefcase, Calendar, MapPin } from "lucide-react"
+import Reveal from "@/components/ui/Reveal"
 import SectionHeader from "@/components/ui/SectionHeader"
 import { useLocale } from "@/components/ui/LocaleProvider"
 import experiencesData from "@/data/experiences.json" with { type: "json" }
@@ -15,11 +16,13 @@ export default function ExperienceSection() {
   return (
     <section id="experience" className="py-20 px-6 bg-surface-elevated/50 border-y border-border scroll-mt-20">
       <div className="mx-auto max-w-5xl">
-        <SectionHeader
-          index={t.experience.index}
-          title={t.experience.title}
-          subtitle={t.experience.subtitle}
-        />
+        <Reveal>
+          <SectionHeader
+            index={t.experience.index}
+            title={t.experience.title}
+            subtitle={t.experience.subtitle}
+          />
+        </Reveal>
 
         <div className="relative space-y-6 before:hidden md:before:block before:absolute before:left-[1.95rem] before:top-4 before:bottom-4 before:w-px before:bg-border">
           {experiences.map((exp, index) => {
@@ -31,10 +34,8 @@ export default function ExperienceSection() {
               localized?.responsibilities ?? exp.responsibilities.map((r) => r.description)
 
             return (
-              <div
-                key={exp.company + index}
-                className="relative flex flex-col md:flex-row gap-5 rounded-2xl bg-surface border border-border p-6 hover:border-primary/40 transition-colors shadow-xs"
-              >
+              <Reveal key={exp.company + index} delay={index * 0.08}>
+                <div className="relative flex flex-col md:flex-row gap-5 rounded-2xl bg-surface border border-border p-6 hover:border-primary/40 transition-colors shadow-xs">
                 <div className="shrink-0">
                   {exp.logo ? (
                     <Image
@@ -81,6 +82,7 @@ export default function ExperienceSection() {
                   </ul>
                 </div>
               </div>
+              </Reveal>
             )
           })}
         </div>

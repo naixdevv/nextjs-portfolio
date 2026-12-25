@@ -2,6 +2,7 @@
 
 import { useState } from "react"
 import { Check, Copy, Mail, MapPin, Send } from "lucide-react"
+import Reveal from "@/components/ui/Reveal"
 import SectionHeader from "@/components/ui/SectionHeader"
 import { useLocale } from "@/components/ui/LocaleProvider"
 import { PROFILE } from "@/data/portfolio"
@@ -23,13 +24,16 @@ export default function ContactSection() {
   return (
     <section id="contact" className="py-20 px-6 bg-surface-elevated/50 border-t border-border scroll-mt-20">
       <div className="mx-auto max-w-3xl">
-        <SectionHeader
-          index={t.contact.index}
-          title={t.contact.title}
-          subtitle={t.contact.subtitle}
-        />
+        <Reveal>
+          <SectionHeader
+            index={t.contact.index}
+            title={t.contact.title}
+            subtitle={t.contact.subtitle}
+          />
+        </Reveal>
 
-        <div className="rounded-2xl bg-surface border border-border p-8 sm:p-10 text-center shadow-xs flex flex-col items-center gap-6">
+        <Reveal delay={0.08}>
+          <div className="rounded-2xl bg-surface border border-border p-8 sm:p-10 text-center shadow-xs flex flex-col items-center gap-6">
           <div className="inline-flex items-center justify-center w-14 h-14 rounded-2xl bg-primary-soft text-primary border border-primary/20">
             <Mail className="w-6 h-6" />
           </div>
@@ -71,6 +75,7 @@ export default function ContactSection() {
             <span>{t.contact.location}</span>
           </div>
         </div>
+        </Reveal>
       </div>
     </section>
   )

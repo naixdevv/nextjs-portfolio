@@ -2,6 +2,7 @@
 
 import Image from "next/image"
 import { GraduationCap } from "lucide-react"
+import Reveal from "@/components/ui/Reveal"
 import SectionHeader from "@/components/ui/SectionHeader"
 import { useLocale } from "@/components/ui/LocaleProvider"
 import { EDUCATION } from "@/data/portfolio"
@@ -12,13 +13,16 @@ export default function EducationSection() {
   return (
     <section id="education" className="py-20 px-6 scroll-mt-20">
       <div className="mx-auto max-w-5xl">
-        <SectionHeader
-          index={t.education.index}
-          title={t.education.title}
-          subtitle={t.education.subtitle}
-        />
+        <Reveal>
+          <SectionHeader
+            index={t.education.index}
+            title={t.education.title}
+            subtitle={t.education.subtitle}
+          />
+        </Reveal>
 
-        <div className="rounded-2xl bg-surface border border-border p-6 sm:p-8 flex flex-col sm:flex-row gap-6 items-start hover:border-primary/40 transition-colors shadow-xs">
+        <Reveal delay={0.08}>
+          <div className="rounded-2xl bg-surface border border-border p-6 sm:p-8 flex flex-col sm:flex-row gap-6 items-start hover:border-primary/40 transition-colors shadow-xs">
           <div className="shrink-0 p-2 rounded-2xl bg-surface-elevated border border-border">
             <Image
               src={EDUCATION.logo}
@@ -64,6 +68,7 @@ export default function EducationSection() {
             </div>
           </div>
         </div>
+        </Reveal>
       </div>
     </section>
   )

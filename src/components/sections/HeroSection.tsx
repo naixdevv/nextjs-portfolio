@@ -2,6 +2,7 @@
 
 import Image from "next/image"
 import { ArrowDownToLine, Mail, Sparkles } from "lucide-react"
+import { motion } from "motion/react"
 import { useLocale } from "@/components/ui/LocaleProvider"
 import { PROFILE } from "@/data/portfolio"
 
@@ -19,7 +20,12 @@ export default function HeroSection() {
       />
 
       <div className="relative mx-auto max-w-4xl flex flex-col items-center text-center gap-6">
-        <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-surface border border-border shadow-xs animate-fade-in">
+        <motion.div
+          initial={{ opacity: 0, y: 12 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.4 }}
+          className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-surface border border-border shadow-xs"
+        >
           <span className="relative flex h-2 w-2">
             <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75" />
             <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500" />
@@ -28,9 +34,14 @@ export default function HeroSection() {
             &lt;{t.hero.role.replace(/\s+/g, "")} /&gt;
           </span>
           <Sparkles className="w-3.5 h-3.5 text-primary" />
-        </div>
+        </motion.div>
 
-        <div className="relative animate-zoom-in">
+        <motion.div
+          initial={{ opacity: 0, scale: 0.9 }}
+          animate={{ opacity: 1, scale: 1 }}
+          transition={{ duration: 0.45, delay: 0.08 }}
+          className="relative"
+        >
           <div className="absolute -inset-1 rounded-full bg-gradient-to-tr from-primary via-accent to-primary opacity-60 blur-sm" />
           <Image
             src={PROFILE.avatar}
@@ -40,9 +51,14 @@ export default function HeroSection() {
             priority
             className="relative object-cover rounded-full aspect-square border-2 border-surface bg-surface"
           />
-        </div>
+        </motion.div>
 
-        <div className="flex flex-col items-center gap-3 animate-slide-up-fade">
+        <motion.div
+          initial={{ opacity: 0, y: 16 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.45, delay: 0.16 }}
+          className="flex flex-col items-center gap-3"
+        >
           <h1 className="text-4xl sm:text-6xl font-bold tracking-tight text-fg">
             {t.hero.greeting}{" "}
             <span className="bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
@@ -55,9 +71,14 @@ export default function HeroSection() {
           <p className="max-w-xl text-base sm:text-lg text-muted leading-relaxed">
             {t.hero.tagline}
           </p>
-        </div>
+        </motion.div>
 
-        <div className="flex flex-wrap items-center justify-center gap-3 pt-2 animate-slide-up-fade">
+        <motion.div
+          initial={{ opacity: 0, y: 16 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.45, delay: 0.24 }}
+          className="flex flex-wrap items-center justify-center gap-3 pt-2"
+        >
           <a
             href={PROFILE.cvUrl}
             download={PROFILE.cvFilename}
@@ -73,7 +94,7 @@ export default function HeroSection() {
             <Mail className="w-4 h-4 text-primary" />
             <span>{t.hero.contactMe}</span>
           </a>
-        </div>
+        </motion.div>
       </div>
     </section>
   )
