@@ -168,15 +168,17 @@ export default function ProjectsSection() {
                     {project.tech.map((tech) => (
                       <span
                         key={tech.label}
-                        className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-surface-elevated border border-border text-xs font-mono text-fg"
+                        className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-surface-elevated border border-border text-xs font-mono text-fg whitespace-nowrap"
                       >
-                        <Image
-                          src={tech.icon}
-                          width={14}
-                          height={14}
-                          alt={tech.alt}
-                          className="w-auto h-auto max-w-3.5 max-h-3.5 object-contain"
-                        />
+                        <span className="flex items-center justify-center w-4 h-4 shrink-0">
+                          <Image
+                            src={tech.icon}
+                            width={14}
+                            height={14}
+                            alt={tech.alt}
+                            className="w-auto h-auto max-w-full max-h-full object-contain"
+                          />
+                        </span>
                         <span>{tech.label}</span>
                       </span>
                     ))}
