@@ -18,8 +18,8 @@ export default function AboutSection() {
           />
         </Reveal>
 
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
-          <Reveal delay={0.08} className="lg:col-span-2">
+        <div className="grid grid-cols-1 lg:grid-cols-5 gap-6">
+          <Reveal delay={0.08} className="lg:col-span-3">
             <div className="h-full rounded-2xl bg-surface border border-border p-6 sm:p-8 shadow-xs">
               <div className="flex items-center gap-2 font-mono text-xs text-primary mb-4">
                 <span className="inline-block w-2 h-2 rounded-full bg-primary" />
@@ -31,7 +31,7 @@ export default function AboutSection() {
             </div>
           </Reveal>
 
-          <div className="grid grid-cols-1 sm:grid-cols-3 lg:grid-cols-1 gap-4">
+          <div className="lg:col-span-2 grid grid-cols-1 sm:grid-cols-2 gap-4">
             {t.about.highlights.map((item, idx) => (
               <Reveal key={item.label} delay={0.12 + idx * 0.06}>
                 <div className="h-full rounded-2xl bg-surface border border-border p-5 flex flex-col justify-center gap-1 hover:border-primary/40 transition-colors">

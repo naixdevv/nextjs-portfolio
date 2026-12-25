@@ -49,6 +49,7 @@ export interface LocalizedText {
     institution: string
     degree: string
     faculty: string
+    period: string
     gpaLabel: string
     capstoneLabel: string
     capstone: string
@@ -68,6 +69,9 @@ export interface LocalizedText {
     backToTop: string
   }
 }
+
+const BIRTH_YEAR = 1997
+const CURRENT_AGE = new Date().getFullYear() - BIRTH_YEAR
 
 export const TRANSLATIONS: Record<Locale, LocalizedText> = {
   en: {
@@ -96,6 +100,7 @@ export const TRANSLATIONS: Record<Locale, LocalizedText> = {
       bio: "Front-End & Flutter Mobile Developer with 7 years of experience in building responsive web and cross-platform mobile applications using Flutter, React.js, and Vue.js. Dedicated to writing clean, maintainable code and delivering high-quality UI/UX through modern frameworks. Strong team player with an eye for detail and a drive for continuous improvement.",
       highlights: [
         { label: "Experience", value: "7+ Years" },
+        { label: "Born / Age", value: `${BIRTH_YEAR} · ${CURRENT_AGE} yrs` },
         { label: "Core Stack", value: "Flutter · React · Vue" },
         { label: "Focus", value: "Clean UI & DX" },
       ],
@@ -126,6 +131,7 @@ export const TRANSLATIONS: Record<Locale, LocalizedText> = {
       institution: "Princess of Naradhiwas University",
       degree: "Bachelor of Business Administration (B.B.A.) in Information Technology Management, Narathiwat",
       faculty: "Faculty of Management Science",
+      period: "2015 – 2019",
       gpaLabel: "GPA",
       capstoneLabel: "Capstone Project:",
       capstone: "E-commerce Application using Expo & Laravel",
@@ -172,6 +178,7 @@ export const TRANSLATIONS: Record<Locale, LocalizedText> = {
       bio: "Front-End & Flutter Mobile Developer ที่มีประสบการณ์กว่า 7 ปีในการพัฒนาเว็บแอปพลิเคชันและโมบายแอปพลิเคชัน (iOS/Android) ด้วย Flutter, React.js และ Vue.js ให้ความสำคัญกับการเขียนโค้ดที่สะอาด ดูแลรักษาง่าย และส่งมอบ UI/UX คุณภาพสูง ทำงานร่วมกับทีมได้ดี ใส่ใจรายละเอียด และพัฒนาตนเองอย่างต่อเนื่อง",
       highlights: [
         { label: "ประสบการณ์", value: "7+ ปี" },
+        { label: "ปีเกิด / อายุ", value: `${BIRTH_YEAR + 543} · ${CURRENT_AGE} ปี` },
         { label: "เทคโนโลยีหลัก", value: "Flutter · React · Vue" },
         { label: "จุดเน้น", value: "Clean UI & DX" },
       ],
@@ -238,7 +245,7 @@ export const TRANSLATIONS: Record<Locale, LocalizedText> = {
         {
           position: "Front-End Developer",
           location: "กรุงเทพมหานคร",
-          period: "สิงหาคม 2022 – พฤษภาคม 2025",
+          period: "สิงหาคม 2565 – พฤษภาคม 2568",
           responsibilities: [
             "แปลงงานออกแบบ UI จาก Figma เป็นโค้ด Front-End ที่แม่นยำและใช้งานได้จริง",
             "พัฒนาและดูแลระบบ CRM และ CMS ด้วย Vue.js, Nuxt.js, TailwindCSS และ PrimeVue",
@@ -252,7 +259,7 @@ export const TRANSLATIONS: Record<Locale, LocalizedText> = {
         {
           position: "Full-Stack Developer",
           location: "กรุงเทพมหานคร",
-          period: "กรกฎาคม 2020 – กรกฎาคม 2022",
+          period: "กรกฎาคม 2563 – กรกฎาคม 2565",
           responsibilities: [
             "พัฒนาเว็บและโมบายแอปพลิเคชันตามแบบ Figma อย่างแม่นยำและรองรับทุกหน้าจอ",
             "สร้างและดูแลแพลตฟอร์มโซเชียลมีเดียและความบันเทิงที่รองรับคอนเทนต์วิดีโอและรูปภาพ",
@@ -265,7 +272,7 @@ export const TRANSLATIONS: Record<Locale, LocalizedText> = {
         {
           position: "Front-End Developer (สหกิจศึกษา)",
           location: "ยะลา",
-          period: "สิงหาคม 2018 – ธันวาคม 2018",
+          period: "สิงหาคม 2561 – ธันวาคม 2561",
           responsibilities: [
             "พัฒนาเว็บแอปพลิเคชันแบบ Responsive ด้วย React.js, Redux และ Bootstrap",
             "ออกแบบและพัฒนา UI สำหรับระบบตะกร้าสินค้า",
@@ -283,6 +290,7 @@ export const TRANSLATIONS: Record<Locale, LocalizedText> = {
       institution: "มหาวิทยาลัยนราธิวาสราชนครินทร์",
       degree: "บริหารธุรกิจบัณฑิต (บธ.บ.) สาขาการจัดการเทคโนโลยีสารสนเทศ, นราธิวาส",
       faculty: "คณะวิทยาการจัดการ",
+      period: "2558 – 2562",
       gpaLabel: "เกรดเฉลี่ย",
       capstoneLabel: "โปรเจกต์จบ:",
       capstone: "แอปพลิเคชันอีคอมเมิร์ซด้วย Expo และ Laravel",

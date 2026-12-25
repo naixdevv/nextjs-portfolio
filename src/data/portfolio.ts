@@ -13,6 +13,7 @@ export const NAV_ITEMS: NavItem[] = [
 export const PROFILE = {
   name: "Supanai Hilmee",
   shortName: "Supanai",
+  birthYear: 1997,
   role: "Front-End Developer",
   tagline: "Crafting fast, accessible, and pixel-perfect web experiences with modern JavaScript frameworks.",
   avatar: "/file/profile.png",

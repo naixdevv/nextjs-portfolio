@@ -5,8 +5,9 @@ import { useLocale } from "@/components/ui/LocaleProvider"
 import { PROFILE } from "@/data/portfolio"
 
 export default function Footer() {
-  const { t } = useLocale()
-  const year = new Date().getFullYear()
+  const { locale, t } = useLocale()
+  const currentYear = new Date().getFullYear()
+  const displayYear = locale === "th" ? currentYear + 543 : currentYear
 
   return (
     <footer className="border-t border-border bg-surface py-8 px-6">
@@ -14,7 +15,7 @@ export default function Footer() {
         <div className="flex items-center gap-2">
           <Code2 className="w-4 h-4 text-primary shrink-0" />
           <span>
-            © {year} <span className="font-medium text-fg">{PROFILE.name}</span>. {t.footer.builtWith}
+            © {displayYear} <span className="font-medium text-fg">{PROFILE.name}</span>. {t.footer.builtWith}
           </span>
         </div>
       </div>

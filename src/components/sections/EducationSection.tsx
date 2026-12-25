@@ -40,7 +40,7 @@ export default function EducationSection() {
               </h3>
               <span className="inline-flex items-center gap-1.5 self-start px-3 py-1 rounded-full bg-primary-soft text-primary font-mono text-xs font-medium">
                 <GraduationCap className="w-3.5 h-3.5" />
-                {EDUCATION.period}
+                {t.education.period}
               </span>
             </div>
 
