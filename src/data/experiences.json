@@ -1,5 +1,24 @@
 [
   {
+    "logo": null,
+    "company": "NANO VIP CAR",
+    "location": "Thepharak, Samut Prakan",
+    "position": "Flutter Mobile Developer",
+    "responsibilities": [
+      {
+        "description": "Developed and maintained cross-platform mobile applications for iOS and Android using Flutter."
+      },
+      {
+        "description": "Implemented clean, responsive UI/UX and integrated RESTful APIs and local storage solutions."
+      },
+      {
+        "description": "Collaborated with cross-functional teams to deliver new features and optimize mobile app performance."
+      }
+    ],
+    "startDate": "December 8, 2025",
+    "endDate": "Present"
+  },
+  {
     "logo": "/file/lemonaide-thailand.jpg",
     "company": "Lemon-Aide (Thailand) Co., Ltd.",
     "location": "Bangkok",

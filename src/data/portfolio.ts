@@ -22,10 +22,10 @@ export const PROFILE = {
   location: "Bangkok, Thailand",
   github: "https://github.com/naixdevv",
   about:
-    "Front-End Developer with 5 years of experience in building responsive and interactive web applications using modern JavaScript frameworks such as React.js and Vue.js. Dedicated to writing clean, maintainable code and delivering high-quality UI/UX through modern frameworks. Strong team player with an eye for detail and a drive for continuous improvement.",
+    "Front-End & Flutter Mobile Developer with 7 years of experience in building responsive web and cross-platform mobile applications using Flutter, React.js, and Vue.js. Dedicated to writing clean, maintainable code and delivering high-quality UI/UX through modern frameworks. Strong team player with an eye for detail and a drive for continuous improvement.",
   highlights: [
-    { label: "Experience", value: "5+ Years" },
-    { label: "Core Stack", value: "React · Vue · Next.js" },
+    { label: "Experience", value: "7+ Years" },
+    { label: "Core Stack", value: "Flutter · React · Vue" },
     { label: "Focus", value: "Clean UI & DX" },
   ],
 }

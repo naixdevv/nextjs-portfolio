@@ -93,10 +93,10 @@ export const TRANSLATIONS: Record<Locale, LocalizedText> = {
       index: "01",
       title: "About Me",
       subtitle: "A quick overview of my background, engineering mindset, and what I build.",
-      bio: "Front-End Developer with 5 years of experience in building responsive and interactive web applications using modern JavaScript frameworks such as React.js and Vue.js. Dedicated to writing clean, maintainable code and delivering high-quality UI/UX through modern frameworks. Strong team player with an eye for detail and a drive for continuous improvement.",
+      bio: "Front-End & Flutter Mobile Developer with 7 years of experience in building responsive web and cross-platform mobile applications using Flutter, React.js, and Vue.js. Dedicated to writing clean, maintainable code and delivering high-quality UI/UX through modern frameworks. Strong team player with an eye for detail and a drive for continuous improvement.",
       highlights: [
-        { label: "Experience", value: "5+ Years" },
-        { label: "Core Stack", value: "React · Vue · Next.js" },
+        { label: "Experience", value: "7+ Years" },
+        { label: "Core Stack", value: "Flutter · React · Vue" },
         { label: "Focus", value: "Clean UI & DX" },
       ],
     },
@@ -169,10 +169,10 @@ export const TRANSLATIONS: Record<Locale, LocalizedText> = {
       index: "01",
       title: "เกี่ยวกับผม",
       subtitle: "ภาพรวมประสบการณ์ แนวคิดการทำงาน และเทคโนโลยีที่เชี่ยวชาญ",
-      bio: "Front-End Developer ที่มีประสบการณ์กว่า 5 ปีในการพัฒนาเว็บแอปพลิเคชันที่รองรับทุกหน้าจอและโต้ตอบได้อย่างลื่นไหลด้วย React.js และ Vue.js ให้ความสำคัญกับการเขียนโค้ดที่สะอาด ดูแลรักษาง่าย และส่งมอบ UI/UX คุณภาพสูง ทำงานร่วมกับทีมได้ดี ใส่ใจรายละเอียด และพัฒนาตนเองอย่างต่อเนื่อง",
+      bio: "Front-End & Flutter Mobile Developer ที่มีประสบการณ์กว่า 7 ปีในการพัฒนาเว็บแอปพลิเคชันและโมบายแอปพลิเคชัน (iOS/Android) ด้วย Flutter, React.js และ Vue.js ให้ความสำคัญกับการเขียนโค้ดที่สะอาด ดูแลรักษาง่าย และส่งมอบ UI/UX คุณภาพสูง ทำงานร่วมกับทีมได้ดี ใส่ใจรายละเอียด และพัฒนาตนเองอย่างต่อเนื่อง",
       highlights: [
-        { label: "ประสบการณ์", value: "5+ ปี" },
-        { label: "เทคโนโลยีหลัก", value: "React · Vue · Next.js" },
+        { label: "ประสบการณ์", value: "7+ ปี" },
+        { label: "เทคโนโลยีหลัก", value: "Flutter · React · Vue" },
         { label: "จุดเน้น", value: "Clean UI & DX" },
       ],
     },
@@ -225,6 +225,16 @@ export const TRANSLATIONS: Record<Locale, LocalizedText> = {
       title: "ประสบการณ์ทำงาน",
       subtitle: "เส้นทางการทำงานด้านการพัฒนาเว็บและโมบายแอปพลิเคชัน",
       items: [
+        {
+          position: "Flutter Mobile Developer",
+          location: "เทพารักษ์, สมุทรปราการ",
+          period: "8 ธันวาคม 2568 – ปัจจุบัน",
+          responsibilities: [
+            "พัฒนาและดูแลโมบายแอปพลิเคชันแบบ Cross-Platform (iOS และ Android) ด้วย Flutter",
+            "ออกแบบและพัฒนา UI/UX ให้รองรับทุกขนาดหน้าจอ พร้อมเชื่อมต่อ RESTful APIs และระบบจัดเก็บข้อมูลในเครื่อง",
+            "ทำงานร่วมกับทีมพัฒนาและฝ่ายต่างๆ เพื่อส่งมอบฟีเจอร์ใหม่และปรับปรุงประสิทธิภาพของแอปพลิเคชัน",
+          ],
+        },
         {
           position: "Front-End Developer",
           location: "กรุงเทพมหานคร",
