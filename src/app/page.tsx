@@ -1,5 +1,6 @@
 import Header from "@/components/layout/Header"
 import Footer from "@/components/layout/Footer"
+import BackToTop from "@/components/layout/BackToTop"
 import HeroSection from "@/components/sections/HeroSection"
 import AboutSection from "@/components/sections/AboutSection"
 import ProjectsSection from "@/components/sections/ProjectsSection"
@@ -22,6 +23,7 @@ export default function HomePage() {
         <ContactSection />
       </main>
       <Footer />
+      <BackToTop />
     </div>
   )
 }
