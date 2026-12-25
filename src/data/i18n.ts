@@ -9,7 +9,20 @@ export interface LocalizedText {
     location: string
     tagline: string
     downloadCv: string
+    viewCv: string
     contactMe: string
+  }
+  cv: {
+    backToPortfolio: string
+    printOrSavePdf: string
+    summary: string
+    experience: string
+    skills: string
+    projects: string
+    education: string
+    frontend: string
+    styling: string
+    backendTools: string
   }
   about: {
     index: string
@@ -101,7 +114,20 @@ export const TRANSLATIONS: Record<Locale, LocalizedText> = {
       location: "Bangkok, Thailand",
       tagline: "Crafting fast, accessible, and pixel-perfect web experiences with modern JavaScript frameworks.",
       downloadCv: "Download CV",
+      viewCv: "View CV",
       contactMe: "Contact Me",
+    },
+    cv: {
+      backToPortfolio: "Back to Portfolio",
+      printOrSavePdf: "Print / Save PDF",
+      summary: "Professional Summary",
+      experience: "Work Experience",
+      skills: "Technical Skills",
+      projects: "Key Projects",
+      education: "Education",
+      frontend: "Frontend & Mobile",
+      styling: "Styling & UI",
+      backendTools: "Backend, Cloud & Tools",
     },
     about: {
       index: "01",
@@ -203,7 +229,20 @@ export const TRANSLATIONS: Record<Locale, LocalizedText> = {
       location: "กรุงเทพมหานคร, ประเทศไทย",
       tagline: "พัฒนาเว็บแอปพลิเคชันที่รวดเร็ว ใช้งานง่าย และใส่ใจทุกรายละเอียดของ UI/UX ด้วย JavaScript Frameworks สมัยใหม่",
       downloadCv: "ดาวน์โหลด CV",
+      viewCv: "ดู CV ออนไลน์",
       contactMe: "ติดต่อผม",
+    },
+    cv: {
+      backToPortfolio: "กลับหน้า Portfolio",
+      printOrSavePdf: "พิมพ์ / บันทึกเป็น PDF",
+      summary: "ข้อมูลสรุป",
+      experience: "ประสบการณ์ทำงาน",
+      skills: "ทักษะทางเทคนิค",
+      projects: "ผลงานเด่น",
+      education: "ประวัติการศึกษา",
+      frontend: "Frontend & Mobile",
+      styling: "Styling & UI",
+      backendTools: "Backend, Cloud & Tools",
     },
     about: {
       index: "01",

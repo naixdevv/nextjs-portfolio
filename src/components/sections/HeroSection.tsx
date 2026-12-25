@@ -1,7 +1,8 @@
 "use client"
 
 import Image from "next/image"
-import { ArrowDownToLine, Mail, Sparkles } from "lucide-react"
+import Link from "next/link"
+import { FileText, Mail, Sparkles } from "lucide-react"
 import { motion } from "motion/react"
 import SocialLinks from "@/components/ui/SocialLinks"
 import { useLocale } from "@/components/ui/LocaleProvider"
@@ -80,14 +81,13 @@ export default function HeroSection() {
           transition={{ duration: 0.45, delay: 0.24 }}
           className="flex flex-wrap items-center justify-center gap-3 pt-2"
         >
-          <a
-            href={PROFILE.cvUrl}
-            download={PROFILE.cvFilename}
+          <Link
+            href="/cv"
             className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-primary hover:bg-primary-hover text-white text-sm font-semibold shadow-lg shadow-primary/25 transition-all hover:-translate-y-0.5"
           >
-            <ArrowDownToLine className="w-4 h-4" />
-            <span>{t.hero.downloadCv}</span>
-          </a>
+            <FileText className="w-4 h-4" />
+            <span>{t.hero.viewCv}</span>
+          </Link>
           <a
             href="#contact"
             className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-surface hover:bg-surface-elevated text-fg border border-border hover:border-primary/40 text-sm font-semibold transition-all hover:-translate-y-0.5"
