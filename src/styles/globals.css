@@ -1,5 +1,5 @@
 @import "tailwindcss";
-@plugin "@midudev/tailwind-animations";
+@import "@midudev/tailwind-animations";
 
 :root {
   --background: #ffffff;
@@ -9,6 +9,10 @@
   :root {
     --background: var(--color-dark);
   }
+}
+
+@theme inline {
+  --font-poppins: var(--font-poppins);
 }
 
 @theme {
