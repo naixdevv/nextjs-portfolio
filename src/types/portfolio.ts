@@ -1,5 +1,7 @@
 export type Locale = "en" | "th"
 
+export type ProjectCategory = "web" | "mobile"
+
 export interface NavItem {
   id: string
   label: string
@@ -20,6 +22,7 @@ export interface Project {
   thumbnail: string
   alt: string
   link: string
+  category: ProjectCategory
   title: string
   description: string
   tech: TechItem[]

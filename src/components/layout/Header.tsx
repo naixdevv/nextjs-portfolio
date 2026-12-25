@@ -12,6 +12,7 @@ export default function Header() {
   const { t } = useLocale()
   const [isOpen, setIsOpen] = useState(false)
   const [scrolled, setScrolled] = useState(false)
+  const [activeSection, setActiveSection] = useState<string>("home")
 
   useEffect(() => {
     const mediaQuery = window.matchMedia("(min-width: 768px)")
@@ -23,7 +24,27 @@ export default function Header() {
   }, [])
 
   useEffect(() => {
-    const handleScroll = () => setScrolled(window.scrollY > 24)
+    const handleScroll = () => {
+      setScrolled(window.scrollY > 24)
+
+      const nearBottom =
+        window.innerHeight + window.scrollY >=
+        document.documentElement.scrollHeight - 40
+      if (nearBottom) {
+        setActiveSection(NAV_ITEMS[NAV_ITEMS.length - 1].id)
+        return
+      }
+
+      let current = NAV_ITEMS[0].id
+      for (const item of NAV_ITEMS) {
+        const el = document.getElementById(item.id)
+        if (el && el.getBoundingClientRect().top <= 140) {
+          current = item.id
+        }
+      }
+      setActiveSection(current)
+    }
+
     handleScroll()
     window.addEventListener("scroll", handleScroll, { passive: true })
     return () => window.removeEventListener("scroll", handleScroll)
@@ -56,15 +77,23 @@ export default function Header() {
         </a>
 
         <nav className="hidden md:flex items-center gap-1" aria-label="Primary">
-          {NAV_ITEMS.map((item) => (
-            <a
-              key={item.id}
-              href={`#${item.id}`}
-              className="px-3 py-1.5 rounded-full text-sm font-medium text-muted hover:text-fg hover:bg-surface-elevated transition-colors"
-            >
-              {t.nav[item.id] ?? item.label}
-            </a>
-          ))}
+          {NAV_ITEMS.map((item) => {
+            const isActive = activeSection === item.id
+            return (
+              <a
+                key={item.id}
+                href={`#${item.id}`}
+                aria-current={isActive ? "page" : undefined}
+                className={`px-3 py-1.5 rounded-full text-sm font-medium transition-colors ${
+                  isActive
+                    ? "bg-primary-soft text-primary"
+                    : "text-muted hover:text-fg hover:bg-surface-elevated"
+                }`}
+              >
+                {t.nav[item.id] ?? item.label}
+              </a>
+            )
+          })}
         </nav>
 
         <div className="flex items-center gap-2">
@@ -112,19 +141,27 @@ export default function Header() {
                 </button>
               </div>
               <nav className="flex flex-col gap-1" aria-label="Mobile">
-                {NAV_ITEMS.map((item, idx) => (
-                  <a
-                    key={item.id}
-                    href={`#${item.id}`}
-                    onClick={() => setIsOpen(false)}
-                    className="flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm font-medium text-muted hover:text-fg hover:bg-surface-elevated transition-colors"
-                  >
-                    <span className="font-mono text-xs text-primary">
-                      0{idx + 1}.
-                    </span>
-                    <span>{t.nav[item.id] ?? item.label}</span>
-                  </a>
-                ))}
+                {NAV_ITEMS.map((item, idx) => {
+                  const isActive = activeSection === item.id
+                  return (
+                    <a
+                      key={item.id}
+                      href={`#${item.id}`}
+                      onClick={() => setIsOpen(false)}
+                      aria-current={isActive ? "page" : undefined}
+                      className={`flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm font-medium transition-colors ${
+                        isActive
+                          ? "bg-primary-soft text-primary"
+                          : "text-muted hover:text-fg hover:bg-surface-elevated"
+                      }`}
+                    >
+                      <span className="font-mono text-xs text-primary">
+                        0{idx + 1}.
+                      </span>
+                      <span>{t.nav[item.id] ?? item.label}</span>
+                    </a>
+                  )
+                })}
               </nav>
             </motion.aside>
           </>

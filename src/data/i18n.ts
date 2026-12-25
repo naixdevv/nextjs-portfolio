@@ -23,6 +23,11 @@ export interface LocalizedText {
     title: string
     subtitle: string
     demo: string
+    filters: {
+      all: string
+      web: string
+      mobile: string
+    }
     screenshotOf: (current: number, total: number) => string
     items: Record<string, { title: string; description: string }>
   }
@@ -110,6 +115,11 @@ export const TRANSLATIONS: Record<Locale, LocalizedText> = {
       title: "Projects",
       subtitle: "Selected production systems, web applications, and tools I have designed and engineered.",
       demo: "Demo",
+      filters: {
+        all: "All",
+        web: "Web",
+        mobile: "Mobile",
+      },
       screenshotOf: (current, total) => `Screenshot ${current} of ${total}`,
       items: {},
     },
@@ -188,6 +198,11 @@ export const TRANSLATIONS: Record<Locale, LocalizedText> = {
       title: "ผลงาน",
       subtitle: "ระบบงานจริง เว็บแอปพลิเคชัน และโปรเจกต์ที่ออกแบบและพัฒนา",
       demo: "ดูตัวอย่าง",
+      filters: {
+        all: "ทั้งหมด",
+        web: "เว็บ",
+        mobile: "โมบาย",
+      },
       screenshotOf: (current, total) => `ภาพที่ ${current} จาก ${total}`,
       items: {
         "Hafiz Flow": {

@@ -3,6 +3,7 @@
     "thumbnail": "/portfolio/hafiz-flow/cover.png",
     "alt": "Hafiz Flow Logo",
     "link": "",
+    "category": "mobile",
     "title": "Hafiz Flow",
     "description": "An offline-first Flutter mobile app with a native Apple Watch companion & WidgetKit extension for reading, listening, memorizing the Quran, and daily Islamic worship.\n - 114 Surahs with Thai, English, Arabic, and Rumi transliteration\n - Offline prayer times, Adhan notifications, and 3D Qibla compass\n - Audio player with Lock Screen artwork & Digital Jade Tasbih\n - Native watchOS app & WidgetKit complications via WatchConnectivity",
     "tech": [
@@ -33,6 +34,7 @@
     "thumbnail": "/portfolio/fit-for-them/cover.png",
     "alt": "FitForThem Logo",
     "link": "",
+    "category": "mobile",
     "title": "FitForThem",
     "description": "An offline-first Flutter fat-loss and strength training tracker designed for parents building a healthier lifestyle for their family, with a monochromatic minimalist Light/Dark UI.\n - Real-time BMR, TDEE, calorie deficit & macro calculator\n - Daily nutrition & workout volume tracking with progressive overload\n - 7-day moving average weight trend charts & body measurements\n - Local SQLite storage with JSON backup export/import",
     "tech": [
@@ -58,6 +60,7 @@
     "thumbnail": "/portfolio/dms/img-01.png",
     "alt": "DMS Image",
     "link": "",
+    "category": "web",
     "title": "Dealer Management System (DMS)",
     "description": "The Dealer Management System is designed to manage the sales of used cars, covering the entire process — from vehicle inventory and auctions to warranty activation, compulsory insurance registration, financing, and report generation.",
     "tech": [
@@ -129,6 +132,7 @@
     "thumbnail": "/portfolio/sneaker-shop/img-01.png",
     "alt": "Sneaker Shop Image",
     "link": "",
+    "category": "mobile",
     "title": "Sneaker Shop Application - Capstone Project",
     "description": "A comprehensive e-commerce application that covers all core functionalities related to online shoe sales. \n - Developed using Expo and Laravel \n - Shopping cart system \n - Order management system \n - Cash on delivery and online payment via Omise (Developer Mode) \n - Product review system \n - Online storefront management \n - Product listing system for store owners",
     "tech": [
@@ -154,6 +158,7 @@
     "thumbnail": "/portfolio/halal-insight/img-01.png",
     "alt": "Halal Insight Image",
     "link": "",
+    "category": "mobile",
     "title": "Halal Insight",
     "description": "The Halal Insight application is designed to showcase various locations across Thailand — including meeting rooms, mosques, restaurants, and cultural centers — to make it easier for users to explore, travel, and discover places of interest.",
     "tech": [
@@ -218,6 +223,7 @@
     "thumbnail": "/portfolio/student-class/img-01.png",
     "alt": "Student Class Image",
     "link": "",
+    "category": "web",
     "title": "Student Class - Mini Project",
     "description": "The Student Classroom System is developed to enhance classroom-based education by providing features such as classroom creation, course setup, group assignments, homework distribution and submission, as well as grading tools for instructors.",
     "tech": [

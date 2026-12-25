@@ -4,6 +4,7 @@ import { useState } from "react"
 import { Check, Copy, Mail, MapPin, Send } from "lucide-react"
 import Reveal from "@/components/ui/Reveal"
 import SectionHeader from "@/components/ui/SectionHeader"
+import SocialLinks from "@/components/ui/SocialLinks"
 import { useLocale } from "@/components/ui/LocaleProvider"
 import { PROFILE } from "@/data/portfolio"
 
@@ -74,6 +75,8 @@ export default function ContactSection() {
             <MapPin className="w-3.5 h-3.5 text-primary" />
             <span>{t.contact.location}</span>
           </div>
+
+          <SocialLinks showLabels className="justify-center pt-1" />
         </div>
         </Reveal>
       </div>

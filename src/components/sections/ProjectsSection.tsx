@@ -7,14 +7,32 @@ import Reveal from "@/components/ui/Reveal"
 import SectionHeader from "@/components/ui/SectionHeader"
 import { useLocale } from "@/components/ui/LocaleProvider"
 import projectsData from "@/data/projects.json" with { type: "json" }
-import type { Project } from "@/types/portfolio"
+import type { Project, ProjectCategory } from "@/types/portfolio"
+
+type FilterOption = "all" | ProjectCategory
 
 const projects = projectsData as Project[]
 
 export default function ProjectsSection() {
   const { t } = useLocale()
+  const [filter, setFilter] = useState<FilterOption>("all")
   const [activeProject, setActiveProject] = useState<Project | null>(null)
   const [slideIndex, setSlideIndex] = useState(0)
+
+  const counts = {
+    all: projects.length,
+    web: projects.filter((p) => p.category === "web").length,
+    mobile: projects.filter((p) => p.category === "mobile").length,
+  }
+
+  const filteredProjects =
+    filter === "all" ? projects : projects.filter((p) => p.category === filter)
+
+  const filterTabs: { key: FilterOption; label: string; count: number }[] = [
+    { key: "all", label: t.projects.filters.all, count: counts.all },
+    { key: "web", label: t.projects.filters.web, count: counts.web },
+    { key: "mobile", label: t.projects.filters.mobile, count: counts.mobile },
+  ]
 
   const openGallery = (project: Project, startIndex = 0) => {
     setActiveProject(project)
@@ -53,8 +71,37 @@ export default function ProjectsSection() {
           />
         </Reveal>
 
+        <div className="flex flex-wrap items-center justify-center gap-2 mb-8">
+          {filterTabs.map((tab) => {
+            const isActive = filter === tab.key
+            return (
+              <button
+                key={tab.key}
+                type="button"
+                onClick={() => setFilter(tab.key)}
+                className={`inline-flex items-center gap-2 px-4 py-2 rounded-full text-xs sm:text-sm font-mono font-medium transition-all border ${
+                  isActive
+                    ? "bg-primary text-white border-primary shadow-md shadow-primary/20"
+                    : "bg-surface text-muted border-border hover:text-fg hover:border-primary/40"
+                }`}
+              >
+                <span>{tab.label}</span>
+                <span
+                  className={`px-1.5 py-0.5 rounded-full text-[11px] leading-none ${
+                    isActive
+                      ? "bg-white/20 text-white"
+                      : "bg-surface-elevated text-muted"
+                  }`}
+                >
+                  {tab.count}
+                </span>
+              </button>
+            )
+          })}
+        </div>
+
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          {projects.map((project, index) => {
+          {filteredProjects.map((project, index) => {
             const localized = t.projects.items[project.title]
             const title = localized?.title ?? project.title
             const description = localized?.description ?? project.description

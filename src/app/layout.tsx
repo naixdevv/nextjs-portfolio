@@ -25,10 +25,45 @@ const jetbrainsMono = JetBrains_Mono({
   weight: ["400", "500", "600", "700"],
 })
 
+const siteUrl = "https://supanai-portfolio-mauve.vercel.app"
+
 export const metadata: Metadata = {
-  title: "Supanai Hilmee — Front-End Developer",
+  metadataBase: new URL(siteUrl),
+  title: {
+    default: "Supanai Hilmee — Front-End & Flutter Mobile Developer",
+    template: "%s | Supanai Hilmee",
+  },
   description:
-    "Portfolio of Supanai Hilmee, a Front-End Developer specializing in React.js, Next.js, Vue.js, Nuxt.js, and modern UI/UX.",
+    "Portfolio of Supanai Hilmee, a Front-End & Flutter Mobile Developer with 7+ years of experience building web and cross-platform mobile applications using Flutter, React.js, Next.js, Vue.js, and Nuxt.js.",
+  keywords: [
+    "Supanai Hilmee",
+    "Front-End Developer",
+    "Flutter Mobile Developer",
+    "Next.js Portfolio",
+    "React.js",
+    "Vue.js",
+    "Bangkok",
+  ],
+  authors: [{ name: "Supanai Hilmee", url: "https://github.com/naixdevv" }],
+  openGraph: {
+    type: "website",
+    url: siteUrl,
+    siteName: "supanai.dev",
+    title: "Supanai Hilmee — Front-End & Flutter Mobile Developer",
+    description:
+      "7+ years of experience crafting responsive web and cross-platform mobile apps with Flutter, React.js, Next.js, and Vue.js.",
+    locale: "en_US",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Supanai Hilmee — Front-End & Flutter Mobile Developer",
+    description:
+      "7+ years of experience crafting responsive web and cross-platform mobile apps with Flutter, React.js, Next.js, and Vue.js.",
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
 }
 
 const initScript = `

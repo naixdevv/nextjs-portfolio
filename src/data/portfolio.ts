@@ -22,6 +22,7 @@ export const PROFILE = {
   email: "supanai.h@gmail.com",
   location: "Bangkok, Thailand",
   github: "https://github.com/naixdevv",
+  linkedin: "https://www.linkedin.com/in/supanai-hilmee-bb0b5b361",
   about:
     "Front-End & Flutter Mobile Developer with 7 years of experience in building responsive web and cross-platform mobile applications using Flutter, React.js, and Vue.js. Dedicated to writing clean, maintainable code and delivering high-quality UI/UX through modern frameworks. Strong team player with an eye for detail and a drive for continuous improvement.",
   highlights: [

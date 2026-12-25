@@ -3,6 +3,7 @@
 import Image from "next/image"
 import { ArrowDownToLine, Mail, Sparkles } from "lucide-react"
 import { motion } from "motion/react"
+import SocialLinks from "@/components/ui/SocialLinks"
 import { useLocale } from "@/components/ui/LocaleProvider"
 import { PROFILE } from "@/data/portfolio"
 
@@ -94,6 +95,14 @@ export default function HeroSection() {
             <Mail className="w-4 h-4 text-primary" />
             <span>{t.hero.contactMe}</span>
           </a>
+        </motion.div>
+
+        <motion.div
+          initial={{ opacity: 0, y: 12 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.45, delay: 0.3 }}
+        >
+          <SocialLinks />
         </motion.div>
       </div>
     </section>
