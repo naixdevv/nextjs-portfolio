@@ -42,8 +42,8 @@
   --color-primary-hover: var(--primary-hover);
   --color-primary-soft: var(--primary-soft);
   --color-accent: var(--accent);
-  --font-sans: var(--font-poppins), var(--font-noto-sans-thai), ui-sans-serif, system-ui, sans-serif;
-  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
+  --font-sans: var(--font-kanit), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-kanit), ui-monospace, SFMono-Regular, monospace;
 }
 
 html {
