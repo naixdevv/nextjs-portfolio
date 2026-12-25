@@ -19,6 +19,7 @@ export interface ProjectFile {
 }
 
 export interface Project {
+  slug?: string
   thumbnail: string
   alt: string
   link: string

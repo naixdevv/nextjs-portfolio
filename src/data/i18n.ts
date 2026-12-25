@@ -23,6 +23,7 @@ export interface LocalizedText {
     title: string
     subtitle: string
     demo: string
+    viewScreens: string
     filters: {
       all: string
       web: string
@@ -119,6 +120,7 @@ export const TRANSLATIONS: Record<Locale, LocalizedText> = {
       title: "Projects",
       subtitle: "Selected production systems, web applications, and tools I have designed and engineered.",
       demo: "Demo",
+      viewScreens: "Explore Screens",
       filters: {
         all: "All",
         web: "Web",
@@ -220,6 +222,7 @@ export const TRANSLATIONS: Record<Locale, LocalizedText> = {
       title: "ผลงาน",
       subtitle: "ระบบงานจริง เว็บแอปพลิเคชัน และโปรเจกต์ที่ออกแบบและพัฒนา",
       demo: "ดูตัวอย่าง",
+      viewScreens: "ดูรายละเอียดหน้าจอ",
       filters: {
         all: "ทั้งหมด",
         web: "เว็บ",

@@ -1,5 +1,6 @@
 [
   {
+    "slug": "hafiz-flow",
     "thumbnail": "/portfolio/hafiz-flow/cover.png",
     "alt": "Hafiz Flow Logo",
     "link": "",
@@ -75,6 +76,7 @@
     ]
   },
   {
+    "slug": "fit-for-them",
     "thumbnail": "/portfolio/fit-for-them/cover.png",
     "alt": "FitForThem Logo",
     "link": "",

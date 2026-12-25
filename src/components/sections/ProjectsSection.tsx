@@ -2,7 +2,8 @@
 
 import { useEffect, useState } from "react"
 import Image from "next/image"
-import { ChevronLeft, ChevronRight, ExternalLink, Images, X } from "lucide-react"
+import Link from "next/link"
+import { ArrowUpRight, ChevronLeft, ChevronRight, ExternalLink, Images, X } from "lucide-react"
 import Reveal from "@/components/ui/Reveal"
 import SectionHeader from "@/components/ui/SectionHeader"
 import { useLocale } from "@/components/ui/LocaleProvider"
@@ -135,17 +136,28 @@ export default function ProjectsSection() {
                     <h3 className="text-xl font-bold text-fg group-hover:text-primary transition-colors">
                       {title}
                     </h3>
-                    {project.link && (
-                      <a
-                        href={project.link}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="shrink-0 inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-primary-soft text-primary hover:bg-primary hover:text-white text-xs font-mono font-medium transition-colors"
-                      >
-                        <span>{t.projects.demo}</span>
-                        <ExternalLink className="w-3 h-3" />
-                      </a>
-                    )}
+                    <div className="flex items-center gap-2 shrink-0">
+                      {project.slug && (
+                        <Link
+                          href={`/projects/${project.slug}`}
+                          className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-primary text-white hover:bg-primary-hover text-xs font-mono font-medium transition-colors shadow-xs"
+                        >
+                          <span>{t.projects.viewScreens}</span>
+                          <ArrowUpRight className="w-3.5 h-3.5" />
+                        </Link>
+                      )}
+                      {project.link && (
+                        <a
+                          href={project.link}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-primary-soft text-primary hover:bg-primary hover:text-white text-xs font-mono font-medium transition-colors"
+                        >
+                          <span>{t.projects.demo}</span>
+                          <ExternalLink className="w-3 h-3" />
+                        </a>
+                      )}
+                    </div>
                   </div>
 
                   <p className="text-sm text-muted whitespace-pre-line leading-relaxed flex-1">
