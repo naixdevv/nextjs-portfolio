@@ -115,7 +115,7 @@ export default function ProjectsSection() {
                           width={14}
                           height={14}
                           alt={tech.alt}
-                          className="aspect-square"
+                          className="w-auto h-auto max-w-3.5 max-h-3.5 object-contain"
                         />
                         <span>{tech.label}</span>
                       </span>

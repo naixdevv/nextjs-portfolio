@@ -29,7 +29,7 @@ export default function SkillsSection() {
                   width={32}
                   height={32}
                   alt={skill.alt}
-                  className={`aspect-square transition-transform duration-300 group-hover:scale-110 ${
+                  className={`w-auto h-auto max-w-8 max-h-8 object-contain transition-transform duration-300 group-hover:scale-110 ${
                     skill.invertOnDark ? "dark:invert" : ""
                   }`}
                 />
