@@ -40,11 +40,13 @@ export const SKILLS: Skill[] = [
   { src: "/icon/vuejs.svg", label: "Vue.js", alt: "Vue.js Icon", category: "Frontend" },
   { src: "/icon/nuxtjs.svg", label: "Nuxt.js", alt: "Nuxt.js Icon", category: "Frontend" },
   { src: "/icon/expo.svg", label: "Expo", alt: "Expo Icon", category: "Frontend", invertOnDark: true },
+  { src: "/icon/flutter.svg", label: "Flutter (iOS & Android)", alt: "Flutter Mobile Icon", category: "Frontend" },
   { src: "/icon/tailwindcss.svg", label: "Tailwind CSS", alt: "TailwindCSS Icon", category: "Styling & UI" },
   { src: "/icon/bootstrap.svg", label: "Bootstrap", alt: "Bootstrap Icon", category: "Styling & UI" },
   { src: "/icon/primevue.svg", label: "PrimeVue", alt: "PrimeVue Icon", category: "Styling & UI" },
   { src: "/icon/laravel.svg", label: "Laravel", alt: "Laravel Icon", category: "Backend & Tools" },
   { src: "/icon/postman.svg", label: "Postman", alt: "Postman Icon", category: "Backend & Tools" },
+  { src: "/icon/ai.svg", label: "AI", alt: "AI Icon", category: "Backend & Tools" },
 ]
 
 export const EDUCATION: EducationItem = {
