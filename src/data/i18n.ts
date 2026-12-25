@@ -51,14 +51,18 @@ export interface LocalizedText {
     index: string
     title: string
     subtitle: string
-    institution: string
-    degree: string
-    faculty: string
-    period: string
-    gpaLabel: string
-    capstoneLabel: string
-    capstone: string
-    coursework: string[]
+    items: {
+      logo?: string
+      institution: string
+      degree: string
+      faculty?: string
+      period: string
+      gpaLabel?: string
+      gpa?: string
+      capstoneLabel?: string
+      capstone?: string
+      coursework?: string[]
+    }[]
   }
   contact: {
     index: string
@@ -138,14 +142,32 @@ export const TRANSLATIONS: Record<Locale, LocalizedText> = {
       index: "05",
       title: "Education",
       subtitle: "Academic foundation in Information Technology Management and software engineering.",
-      institution: "Princess of Naradhiwas University",
-      degree: "Bachelor of Business Administration (B.B.A.) in Information Technology Management, Narathiwat",
-      faculty: "Faculty of Management Science",
-      period: "2015 – 2019",
-      gpaLabel: "GPA",
-      capstoneLabel: "Capstone Project:",
-      capstone: "E-commerce Application using Expo & Laravel",
-      coursework: ["Web Programming", "Database Systems", "IT Project Management"],
+      items: [
+        {
+          logo: "/file/pnu.png",
+          institution: "Princess of Naradhiwas University",
+          degree: "Bachelor of Business Administration (B.B.A.) in Information Technology Management, Narathiwat",
+          faculty: "Faculty of Management Science",
+          period: "2015 – 2019",
+          gpaLabel: "GPA",
+          gpa: "3.02",
+          capstoneLabel: "Capstone Project:",
+          capstone: "E-commerce Application using Expo & Laravel",
+          coursework: ["Web Programming", "Database Systems", "IT Project Management"],
+        },
+        {
+          institution: "Naradhiwas School",
+          degree: "Junior & Senior High School (Grades 7 – 12)",
+          faculty: "Mueang Narathiwat, Narathiwat",
+          period: "2009 – 2015",
+        },
+        {
+          institution: "Suansawan Wittaya School",
+          degree: "Primary Education (Grades 1 – 6)",
+          faculty: "Mueang Narathiwat, Narathiwat",
+          period: "2003 – 2009",
+        },
+      ],
     },
     contact: {
       index: "06",
@@ -301,15 +323,33 @@ export const TRANSLATIONS: Record<Locale, LocalizedText> = {
     education: {
       index: "05",
       title: "การศึกษา",
-      subtitle: "พื้นฐานการศึกษาด้านการจัดการเทคโนโลยีสารสนเทศและการพัฒนาซอฟต์แวร์",
-      institution: "มหาวิทยาลัยนราธิวาสราชนครินทร์",
-      degree: "บริหารธุรกิจบัณฑิต (บธ.บ.) สาขาการจัดการเทคโนโลยีสารสนเทศ, นราธิวาส",
-      faculty: "คณะวิทยาการจัดการ",
-      period: "2558 – 2562",
-      gpaLabel: "เกรดเฉลี่ย",
-      capstoneLabel: "โปรเจกต์จบ:",
-      capstone: "แอปพลิเคชันอีคอมเมิร์ซด้วย Expo และ Laravel",
-      coursework: ["การเขียนโปรแกรมเว็บ", "ระบบฐานข้อมูล", "การบริหารโครงการไอที"],
+      subtitle: "ประวัติการศึกษาตั้งแต่ระดับประถมศึกษา มัธยมศึกษา จนถึงระดับอุดมศึกษา",
+      items: [
+        {
+          logo: "/file/pnu.png",
+          institution: "มหาวิทยาลัยนราธิวาสราชนครินทร์",
+          degree: "บริหารธุรกิจบัณฑิต (บธ.บ.) สาขาการจัดการเทคโนโลยีสารสนเทศ, นราธิวาส",
+          faculty: "คณะวิทยาการจัดการ",
+          period: "2558 – 2562",
+          gpaLabel: "เกรดเฉลี่ย",
+          gpa: "3.02",
+          capstoneLabel: "โปรเจกต์จบ:",
+          capstone: "แอปพลิเคชันอีคอมเมิร์ซด้วย Expo และ Laravel",
+          coursework: ["การเขียนโปรแกรมเว็บ", "ระบบฐานข้อมูล", "การบริหารโครงการไอที"],
+        },
+        {
+          institution: "โรงเรียนนราธิวาส",
+          degree: "มัธยมศึกษาตอนต้น และมัธยมศึกษาตอนปลาย (ม.1 – ม.6)",
+          faculty: "อำเภอเมือง จังหวัดนราธิวาส",
+          period: "2552 – 2558",
+        },
+        {
+          institution: "โรงเรียนสวนสวรรค์วิทยา",
+          degree: "ประถมศึกษา (ป.1 – ป.6)",
+          faculty: "อำเภอเมือง จังหวัดนราธิวาส",
+          period: "2546 – 2552",
+        },
+      ],
     },
     contact: {
       index: "06",
