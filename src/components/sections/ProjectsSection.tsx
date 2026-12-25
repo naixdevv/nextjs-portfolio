@@ -1,0 +1,190 @@
+"use client"
+
+import { useEffect, useState } from "react"
+import Image from "next/image"
+import { ChevronLeft, ChevronRight, ExternalLink, Images, X } from "lucide-react"
+import SectionHeader from "@/components/ui/SectionHeader"
+import projectsData from "@/data/projects.json" with { type: "json" }
+import type { Project } from "@/types/portfolio"
+
+const projects = projectsData as Project[]
+
+export default function ProjectsSection() {
+  const [activeProject, setActiveProject] = useState<Project | null>(null)
+  const [slideIndex, setSlideIndex] = useState(0)
+
+  const openGallery = (project: Project, startIndex = 0) => {
+    setActiveProject(project)
+    setSlideIndex(startIndex)
+  }
+
+  const closeGallery = () => {
+    setActiveProject(null)
+    setSlideIndex(0)
+  }
+
+  useEffect(() => {
+    if (!activeProject) return
+    const total = activeProject.files.length
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") closeGallery()
+      if (e.key === "ArrowRight") setSlideIndex((prev) => (prev + 1) % total)
+      if (e.key === "ArrowLeft") setSlideIndex((prev) => (prev - 1 + total) % total)
+    }
+    window.addEventListener("keydown", onKeyDown)
+    document.body.style.overflow = "hidden"
+    return () => {
+      window.removeEventListener("keydown", onKeyDown)
+      document.body.style.overflow = ""
+    }
+  }, [activeProject])
+
+  return (
+    <section id="projects" className="py-20 px-6 bg-surface-elevated/50 border-y border-border scroll-mt-20">
+      <div className="mx-auto max-w-5xl">
+        <SectionHeader
+          index="02"
+          title="Projects"
+          subtitle="Selected production systems, web applications, and tools I have designed and engineered."
+        />
+
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          {projects.map((project, index) => (
+            <article
+              key={project.title + index}
+              className="group flex flex-col rounded-2xl bg-surface border border-border overflow-hidden hover:border-primary/40 hover:shadow-xl hover:shadow-primary/5 transition-all duration-300"
+            >
+              <button
+                type="button"
+                onClick={() => openGallery(project, 0)}
+                className="relative w-full aspect-video bg-surface-elevated overflow-hidden text-left"
+                aria-label={`Preview ${project.title} screenshots`}
+              >
+                <Image
+                  src={project.thumbnail}
+                  fill
+                  sizes="(max-width: 768px) 100vw, 50vw"
+                  alt={project.alt || project.title}
+                  className="object-contain p-3 transition-transform duration-500 group-hover:scale-103"
+                />
+                {project.files.length > 0 && (
+                  <span className="absolute bottom-3 right-3 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-surface/90 backdrop-blur-xs border border-border text-xs font-mono text-fg shadow-xs">
+                    <Images className="w-3.5 h-3.5 text-primary" />
+                    <span>{project.files.length}</span>
+                  </span>
+                )}
+              </button>
+
+              <div className="flex flex-col flex-1 p-6 gap-4">
+                <div className="flex items-start justify-between gap-3">
+                  <h3 className="text-xl font-bold text-fg group-hover:text-primary transition-colors">
+                    {project.title}
+                  </h3>
+                  {project.link && (
+                    <a
+                      href={project.link}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="shrink-0 inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-primary-soft text-primary hover:bg-primary hover:text-white text-xs font-mono font-medium transition-colors"
+                    >
+                      <span>Demo</span>
+                      <ExternalLink className="w-3 h-3" />
+                    </a>
+                  )}
+                </div>
+
+                <p className="text-sm text-muted whitespace-pre-line leading-relaxed flex-1">
+                  {project.description}
+                </p>
+
+                <div className="flex flex-wrap gap-2 pt-2 border-t border-border/70">
+                  {project.tech.map((tech) => (
+                    <span
+                      key={tech.label}
+                      className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-surface-elevated border border-border text-xs font-mono text-fg"
+                    >
+                      <Image
+                        src={tech.icon}
+                        width={14}
+                        height={14}
+                        alt={tech.alt}
+                        className="aspect-square"
+                      />
+                      <span>{tech.label}</span>
+                    </span>
+                  ))}
+                </div>
+              </div>
+            </article>
+          ))}
+        </div>
+      </div>
+
+      {activeProject && activeProject.files.length > 0 && (
+        <div
+          className="fixed inset-0 z-50 flex items-center justify-center bg-black/80 backdrop-blur-sm p-4"
+          onClick={closeGallery}
+          role="dialog"
+          aria-modal="true"
+          aria-label={activeProject.title}
+        >
+          <div
+            className="relative w-full max-w-4xl rounded-2xl bg-surface border border-border p-4 sm:p-6 shadow-2xl"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <div className="flex items-center justify-between gap-4 mb-4">
+              <div>
+                <h3 className="text-lg font-bold text-fg">{activeProject.title}</h3>
+                <p className="font-mono text-xs text-muted">
+                  Screenshot {slideIndex + 1} of {activeProject.files.length}
+                </p>
+              </div>
+              <button
+                type="button"
+                onClick={closeGallery}
+                aria-label="Close gallery"
+                className="inline-flex items-center justify-center w-9 h-9 rounded-full border border-border bg-surface-elevated text-fg hover:border-primary/50"
+              >
+                <X className="w-4 h-4" />
+              </button>
+            </div>
+
+            <div className="relative aspect-video w-full rounded-xl bg-surface-elevated overflow-hidden border border-border">
+              <Image
+                src={activeProject.files[slideIndex].src}
+                fill
+                sizes="(max-width: 1024px) 100vw, 896px"
+                alt={activeProject.files[slideIndex].alt}
+                className="object-contain p-2"
+              />
+              {activeProject.files.length > 1 && (
+                <>
+                  <button
+                    type="button"
+                    aria-label="Previous screenshot"
+                    onClick={() =>
+                      setSlideIndex((prev) => (prev - 1 + activeProject.files.length) % activeProject.files.length)
+                    }
+                    className="absolute left-3 top-1/2 -translate-y-1/2 inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface/90 border border-border text-fg hover:text-primary shadow-md"
+                  >
+                    <ChevronLeft className="w-5 h-5" />
+                  </button>
+                  <button
+                    type="button"
+                    aria-label="Next screenshot"
+                    onClick={() =>
+                      setSlideIndex((prev) => (prev + 1) % activeProject.files.length)
+                    }
+                    className="absolute right-3 top-1/2 -translate-y-1/2 inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface/90 border border-border text-fg hover:text-primary shadow-md"
+                  >
+                    <ChevronRight className="w-5 h-5" />
+                  </button>
+                </>
+              )}
+            </div>
+          </div>
+        </div>
+      )}
+    </section>
+  )
+}

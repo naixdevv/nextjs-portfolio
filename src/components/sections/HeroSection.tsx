@@ -1,0 +1,75 @@
+import Image from "next/image"
+import { ArrowDownToLine, Mail, Sparkles } from "lucide-react"
+import { PROFILE } from "@/data/portfolio"
+
+export default function HeroSection() {
+  return (
+    <section
+      id="home"
+      className="relative overflow-hidden pt-32 pb-20 sm:pt-40 sm:pb-28 px-6 bg-grid-pattern border-b border-border"
+    >
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute -top-24 left-1/2 -translate-x-1/2 w-[36rem] h-[20rem] rounded-full bg-primary/15 blur-3xl"
+      />
+
+      <div className="relative mx-auto max-w-4xl flex flex-col items-center text-center gap-6">
+        <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-surface border border-border shadow-xs animate-fade-in">
+          <span className="relative flex h-2 w-2">
+            <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75" />
+            <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500" />
+          </span>
+          <span className="font-mono text-xs text-muted">
+            &lt;{PROFILE.role.replace(/\s+/g, "")} /&gt;
+          </span>
+          <Sparkles className="w-3.5 h-3.5 text-primary" />
+        </div>
+
+        <div className="relative animate-zoom-in">
+          <div className="absolute -inset-1 rounded-full bg-gradient-to-tr from-primary via-accent to-primary opacity-60 blur-sm" />
+          <Image
+            src={PROFILE.avatar}
+            width={144}
+            height={144}
+            alt={PROFILE.name}
+            priority
+            className="relative object-cover rounded-full aspect-square border-2 border-surface bg-surface"
+          />
+        </div>
+
+        <div className="flex flex-col items-center gap-3 animate-slide-up-fade">
+          <h1 className="text-4xl sm:text-6xl font-bold tracking-tight text-fg">
+            Hi, I&apos;m{" "}
+            <span className="bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
+              {PROFILE.shortName}
+            </span>
+          </h1>
+          <p className="font-mono text-sm sm:text-base text-primary font-medium">
+            {PROFILE.role} · {PROFILE.location}
+          </p>
+          <p className="max-w-xl text-base sm:text-lg text-muted leading-relaxed">
+            {PROFILE.tagline}
+          </p>
+        </div>
+
+        <div className="flex flex-wrap items-center justify-center gap-3 pt-2 animate-slide-up-fade">
+          <a
+            href={PROFILE.cvUrl}
+            download={PROFILE.cvFilename}
+            className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-primary hover:bg-primary-hover text-white text-sm font-semibold shadow-lg shadow-primary/25 transition-all hover:-translate-y-0.5"
+          >
+            <ArrowDownToLine className="w-4 h-4" />
+            <span>Download CV</span>
+          </a>
+          <a
+            href="#contact"
+            className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-surface hover:bg-surface-elevated text-fg border border-border hover:border-primary/40 text-sm font-semibold transition-all hover:-translate-y-0.5"
+          >
+            <Mail className="w-4 h-4 text-primary" />
+            <span>Contact Me</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  )
+}
