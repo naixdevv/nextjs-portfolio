@@ -1,7 +1,11 @@
+"use client"
+
 import { ArrowUp, Code2 } from "lucide-react"
+import { useLocale } from "@/components/ui/LocaleProvider"
 import { PROFILE } from "@/data/portfolio"
 
 export default function Footer() {
+  const { t } = useLocale()
   const year = new Date().getFullYear()
 
   return (
@@ -10,14 +14,14 @@ export default function Footer() {
         <div className="flex items-center gap-2">
           <Code2 className="w-4 h-4 text-primary" />
           <span>
-            © {year} <span className="font-medium text-fg">{PROFILE.name}</span>. Built with Next.js & Tailwind CSS.
+            © {year} <span className="font-medium text-fg">{PROFILE.name}</span>. {t.footer.builtWith}
           </span>
         </div>
         <a
           href="#home"
           className="inline-flex items-center gap-1.5 font-mono text-xs text-muted hover:text-primary transition-colors"
         >
-          <span>Back to top</span>
+          <span>{t.footer.backToTop}</span>
           <ArrowUp className="w-3.5 h-3.5" />
         </a>
       </div>

@@ -1,3 +1,5 @@
+export type Locale = "en" | "th"
+
 export interface NavItem {
   id: string
   label: string

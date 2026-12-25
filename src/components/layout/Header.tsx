@@ -4,9 +4,12 @@ import { useEffect, useState } from "react"
 import { Menu, Terminal, X } from "lucide-react"
 import { AnimatePresence, motion } from "motion/react"
 import { NAV_ITEMS, PROFILE } from "@/data/portfolio"
+import { useLocale } from "@/components/ui/LocaleProvider"
+import LocaleToggle from "@/components/layout/LocaleToggle"
 import ThemeToggle from "@/components/layout/ThemeToggle"
 
 export default function Header() {
+  const { t } = useLocale()
   const [isOpen, setIsOpen] = useState(false)
   const [scrolled, setScrolled] = useState(false)
 
@@ -59,12 +62,13 @@ export default function Header() {
               href={`#${item.id}`}
               className="px-3 py-1.5 rounded-full text-sm font-medium text-muted hover:text-fg hover:bg-surface-elevated transition-colors"
             >
-              {item.label}
+              {t.nav[item.id] ?? item.label}
             </a>
           ))}
         </nav>
 
         <div className="flex items-center gap-2">
+          <LocaleToggle />
           <ThemeToggle />
           <button
             type="button"
@@ -118,7 +122,7 @@ export default function Header() {
                     <span className="font-mono text-xs text-primary">
                       0{idx + 1}.
                     </span>
-                    <span>{item.label}</span>
+                    <span>{t.nav[item.id] ?? item.label}</span>
                   </a>
                 ))}
               </nav>

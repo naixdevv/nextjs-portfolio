@@ -1,8 +1,13 @@
+"use client"
+
 import Image from "next/image"
 import { ArrowDownToLine, Mail, Sparkles } from "lucide-react"
+import { useLocale } from "@/components/ui/LocaleProvider"
 import { PROFILE } from "@/data/portfolio"
 
 export default function HeroSection() {
+  const { t } = useLocale()
+
   return (
     <section
       id="home"
@@ -20,7 +25,7 @@ export default function HeroSection() {
             <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500" />
           </span>
           <span className="font-mono text-xs text-muted">
-            &lt;{PROFILE.role.replace(/\s+/g, "")} /&gt;
+            &lt;{t.hero.role.replace(/\s+/g, "")} /&gt;
           </span>
           <Sparkles className="w-3.5 h-3.5 text-primary" />
         </div>
@@ -39,16 +44,16 @@ export default function HeroSection() {
 
         <div className="flex flex-col items-center gap-3 animate-slide-up-fade">
           <h1 className="text-4xl sm:text-6xl font-bold tracking-tight text-fg">
-            Hi, I&apos;m{" "}
+            {t.hero.greeting}{" "}
             <span className="bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
-              {PROFILE.shortName}
+              {t.hero.name}
             </span>
           </h1>
           <p className="font-mono text-sm sm:text-base text-primary font-medium">
-            {PROFILE.role} · {PROFILE.location}
+            {t.hero.role} · {t.hero.location}
           </p>
           <p className="max-w-xl text-base sm:text-lg text-muted leading-relaxed">
-            {PROFILE.tagline}
+            {t.hero.tagline}
           </p>
         </div>
 
@@ -59,14 +64,14 @@ export default function HeroSection() {
             className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-primary hover:bg-primary-hover text-white text-sm font-semibold shadow-lg shadow-primary/25 transition-all hover:-translate-y-0.5"
           >
             <ArrowDownToLine className="w-4 h-4" />
-            <span>Download CV</span>
+            <span>{t.hero.downloadCv}</span>
           </a>
           <a
             href="#contact"
             className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-surface hover:bg-surface-elevated text-fg border border-border hover:border-primary/40 text-sm font-semibold transition-all hover:-translate-y-0.5"
           >
             <Mail className="w-4 h-4 text-primary" />
-            <span>Contact Me</span>
+            <span>{t.hero.contactMe}</span>
           </a>
         </div>
       </div>

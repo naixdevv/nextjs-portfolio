@@ -1,14 +1,18 @@
+"use client"
+
 import SectionHeader from "@/components/ui/SectionHeader"
-import { PROFILE } from "@/data/portfolio"
+import { useLocale } from "@/components/ui/LocaleProvider"
 
 export default function AboutSection() {
+  const { t } = useLocale()
+
   return (
     <section id="about" className="py-20 px-6 scroll-mt-20">
       <div className="mx-auto max-w-5xl">
         <SectionHeader
-          index="01"
-          title="About Me"
-          subtitle="A quick overview of my background, engineering mindset, and what I build."
+          index={t.about.index}
+          title={t.about.title}
+          subtitle={t.about.subtitle}
         />
 
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
@@ -18,12 +22,12 @@ export default function AboutSection() {
               <span>README.md</span>
             </div>
             <p className="text-base sm:text-lg text-muted leading-relaxed">
-              {PROFILE.about}
+              {t.about.bio}
             </p>
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-3 lg:grid-cols-1 gap-4">
-            {PROFILE.highlights.map((item) => (
+            {t.about.highlights.map((item) => (
               <div
                 key={item.label}
                 className="rounded-2xl bg-surface border border-border p-5 flex flex-col justify-center gap-1 hover:border-primary/40 transition-colors"

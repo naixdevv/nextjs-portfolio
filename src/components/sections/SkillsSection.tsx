@@ -1,15 +1,20 @@
+"use client"
+
 import Image from "next/image"
 import SectionHeader from "@/components/ui/SectionHeader"
+import { useLocale } from "@/components/ui/LocaleProvider"
 import { SKILLS } from "@/data/portfolio"
 
 export default function SkillsSection() {
+  const { t } = useLocale()
+
   return (
     <section id="skills" className="py-20 px-6 scroll-mt-20">
       <div className="mx-auto max-w-5xl">
         <SectionHeader
-          index="03"
-          title="Skills & Stack"
-          subtitle="Technologies and tools I use to bring products from design to production."
+          index={t.skills.index}
+          title={t.skills.title}
+          subtitle={t.skills.subtitle}
         />
 
         <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 lg:grid-cols-7 gap-4">

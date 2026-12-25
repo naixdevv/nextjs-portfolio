@@ -4,12 +4,14 @@ import { useEffect, useState } from "react"
 import Image from "next/image"
 import { ChevronLeft, ChevronRight, ExternalLink, Images, X } from "lucide-react"
 import SectionHeader from "@/components/ui/SectionHeader"
+import { useLocale } from "@/components/ui/LocaleProvider"
 import projectsData from "@/data/projects.json" with { type: "json" }
 import type { Project } from "@/types/portfolio"
 
 const projects = projectsData as Project[]
 
 export default function ProjectsSection() {
+  const { t } = useLocale()
   const [activeProject, setActiveProject] = useState<Project | null>(null)
   const [slideIndex, setSlideIndex] = useState(0)
 
@@ -43,80 +45,86 @@ export default function ProjectsSection() {
     <section id="projects" className="py-20 px-6 bg-surface-elevated/50 border-y border-border scroll-mt-20">
       <div className="mx-auto max-w-5xl">
         <SectionHeader
-          index="02"
-          title="Projects"
-          subtitle="Selected production systems, web applications, and tools I have designed and engineered."
+          index={t.projects.index}
+          title={t.projects.title}
+          subtitle={t.projects.subtitle}
         />
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          {projects.map((project, index) => (
-            <article
-              key={project.title + index}
-              className="group flex flex-col rounded-2xl bg-surface border border-border overflow-hidden hover:border-primary/40 hover:shadow-xl hover:shadow-primary/5 transition-all duration-300"
-            >
-              <button
-                type="button"
-                onClick={() => openGallery(project, 0)}
-                className="relative w-full aspect-video bg-surface-elevated overflow-hidden text-left"
-                aria-label={`Preview ${project.title} screenshots`}
+          {projects.map((project, index) => {
+            const localized = t.projects.items[project.title]
+            const title = localized?.title ?? project.title
+            const description = localized?.description ?? project.description
+
+            return (
+              <article
+                key={project.title + index}
+                className="group flex flex-col rounded-2xl bg-surface border border-border overflow-hidden hover:border-primary/40 hover:shadow-xl hover:shadow-primary/5 transition-all duration-300"
               >
-                <Image
-                  src={project.thumbnail}
-                  fill
-                  sizes="(max-width: 768px) 100vw, 50vw"
-                  alt={project.alt || project.title}
-                  className="object-contain p-3 transition-transform duration-500 group-hover:scale-103"
-                />
-                {project.files.length > 0 && (
-                  <span className="absolute bottom-3 right-3 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-surface/90 backdrop-blur-xs border border-border text-xs font-mono text-fg shadow-xs">
-                    <Images className="w-3.5 h-3.5 text-primary" />
-                    <span>{project.files.length}</span>
-                  </span>
-                )}
-              </button>
-
-              <div className="flex flex-col flex-1 p-6 gap-4">
-                <div className="flex items-start justify-between gap-3">
-                  <h3 className="text-xl font-bold text-fg group-hover:text-primary transition-colors">
-                    {project.title}
-                  </h3>
-                  {project.link && (
-                    <a
-                      href={project.link}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="shrink-0 inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-primary-soft text-primary hover:bg-primary hover:text-white text-xs font-mono font-medium transition-colors"
-                    >
-                      <span>Demo</span>
-                      <ExternalLink className="w-3 h-3" />
-                    </a>
-                  )}
-                </div>
-
-                <p className="text-sm text-muted whitespace-pre-line leading-relaxed flex-1">
-                  {project.description}
-                </p>
-
-                <div className="flex flex-wrap gap-2 pt-2 border-t border-border/70">
-                  {project.tech.map((tech) => (
-                    <span
-                      key={tech.label}
-                      className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-surface-elevated border border-border text-xs font-mono text-fg"
-                    >
-                      <Image
-                        src={tech.icon}
-                        width={14}
-                        height={14}
-                        alt={tech.alt}
-                        className="aspect-square"
-                      />
-                      <span>{tech.label}</span>
+                <button
+                  type="button"
+                  onClick={() => openGallery(project, 0)}
+                  className="relative w-full aspect-video bg-surface-elevated overflow-hidden text-left"
+                  aria-label={`Preview ${title} screenshots`}
+                >
+                  <Image
+                    src={project.thumbnail}
+                    fill
+                    sizes="(max-width: 768px) 100vw, 50vw"
+                    alt={project.alt || title}
+                    className="object-contain p-3 transition-transform duration-500 group-hover:scale-103"
+                  />
+                  {project.files.length > 0 && (
+                    <span className="absolute bottom-3 right-3 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-surface/90 backdrop-blur-xs border border-border text-xs font-mono text-fg shadow-xs">
+                      <Images className="w-3.5 h-3.5 text-primary" />
+                      <span>{project.files.length}</span>
                     </span>
-                  ))}
+                  )}
+                </button>
+
+                <div className="flex flex-col flex-1 p-6 gap-4">
+                  <div className="flex items-start justify-between gap-3">
+                    <h3 className="text-xl font-bold text-fg group-hover:text-primary transition-colors">
+                      {title}
+                    </h3>
+                    {project.link && (
+                      <a
+                        href={project.link}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="shrink-0 inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-primary-soft text-primary hover:bg-primary hover:text-white text-xs font-mono font-medium transition-colors"
+                      >
+                        <span>{t.projects.demo}</span>
+                        <ExternalLink className="w-3 h-3" />
+                      </a>
+                    )}
+                  </div>
+
+                  <p className="text-sm text-muted whitespace-pre-line leading-relaxed flex-1">
+                    {description}
+                  </p>
+
+                  <div className="flex flex-wrap gap-2 pt-2 border-t border-border/70">
+                    {project.tech.map((tech) => (
+                      <span
+                        key={tech.label}
+                        className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-surface-elevated border border-border text-xs font-mono text-fg"
+                      >
+                        <Image
+                          src={tech.icon}
+                          width={14}
+                          height={14}
+                          alt={tech.alt}
+                          className="aspect-square"
+                        />
+                        <span>{tech.label}</span>
+                      </span>
+                    ))}
+                  </div>
                 </div>
-              </div>
-            </article>
-          ))}
+              </article>
+            )
+          })}
         </div>
       </div>
 
@@ -134,9 +142,11 @@ export default function ProjectsSection() {
           >
             <div className="flex items-center justify-between gap-4 mb-4">
               <div>
-                <h3 className="text-lg font-bold text-fg">{activeProject.title}</h3>
+                <h3 className="text-lg font-bold text-fg">
+                  {t.projects.items[activeProject.title]?.title ?? activeProject.title}
+                </h3>
                 <p className="font-mono text-xs text-muted">
-                  Screenshot {slideIndex + 1} of {activeProject.files.length}
+                  {t.projects.screenshotOf(slideIndex + 1, activeProject.files.length)}
                 </p>
               </div>
               <button
