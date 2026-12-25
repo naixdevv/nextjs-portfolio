@@ -23,6 +23,7 @@ export interface Project {
   thumbnail: string
   alt: string
   link: string
+  repo?: string
   category: ProjectCategory
   title: string
   description: string

@@ -1,5 +1,6 @@
 import type { Metadata } from "next"
 import { Kanit } from "next/font/google"
+import { Analytics } from "@vercel/analytics/next"
 import { LocaleProvider } from "@/components/ui/LocaleProvider"
 import { ThemeProvider } from "@/components/ui/ThemeProvider"
 import "./globals.css"
@@ -80,6 +81,7 @@ export default function RootLayout({
         <ThemeProvider>
           <LocaleProvider>{children}</LocaleProvider>
         </ThemeProvider>
+        <Analytics />
       </body>
     </html>
   )

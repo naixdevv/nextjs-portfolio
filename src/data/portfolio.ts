@@ -17,8 +17,6 @@ export const PROFILE = {
   role: "Front-End Developer",
   tagline: "Crafting fast, accessible, and pixel-perfect web experiences with modern JavaScript frameworks.",
   avatar: "/file/profile.png",
-  cvUrl: "/cv/supanai_resume.pdf",
-  cvFilename: "supanai_resume.pdf",
   email: "supanai.h@gmail.com",
   location: "Bangkok, Thailand",
   github: "https://github.com/naixdevv",

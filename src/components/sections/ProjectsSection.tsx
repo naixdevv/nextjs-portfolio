@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react"
 import Image from "next/image"
 import Link from "next/link"
-import { ArrowUpRight, ChevronLeft, ChevronRight, ExternalLink, Images, X } from "lucide-react"
+import { ArrowUpRight, ChevronLeft, ChevronRight, Code2, ExternalLink, Images, X } from "lucide-react"
 import Reveal from "@/components/ui/Reveal"
 import SectionHeader from "@/components/ui/SectionHeader"
 import { useLocale } from "@/components/ui/LocaleProvider"
@@ -145,6 +145,17 @@ export default function ProjectsSection() {
                           <span>{t.projects.viewScreens}</span>
                           <ArrowUpRight className="w-3.5 h-3.5" />
                         </Link>
+                      )}
+                      {project.repo && (
+                        <a
+                          href={project.repo}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-surface-elevated text-fg border border-border hover:border-primary/40 hover:text-primary text-xs font-mono font-medium transition-colors"
+                        >
+                          <Code2 className="w-3.5 h-3.5" />
+                          <span>{t.projects.code}</span>
+                        </a>
                       )}
                       {project.link && (
                         <a
